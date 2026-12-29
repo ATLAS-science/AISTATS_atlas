@@ -1,0 +1,32 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Towards Understanding Out-of-Distribution Generalization for In-Context Learning via Low-Dimensional Subspaces,Soo Min Kwon; Alec S. Xu; Can Yaras; Laura Balzano; Qing Qu,,,causcale2026.txt
+1,2026,paper,Causal Inference with Time Series Foundation Models,Cyrus Illick; Saeyoung Rho; Vishal Misra,,,causcale2026.txt
+1,2026,paper,Causal Sparse Concepts for Faithful Explanations of Large Models,Khalid Oublal; Quentin Bouniot; Qi Gan; Stephan Clémençon; Zeynep Akata,,,causcale2026.txt
+1,2026,paper,Does Persona Change Reasoning? A Causal Mediation Analysis of System Prompt Interventions,Aravilli Atchuta Ram,,,causcale2026.txt
+1,2026,paper,Scalable Policy Maximization Under Network Interference,Aidan Gleich; Eric Laber; Alexander Volfovsky,,,causcale2026.txt
+1,2026,paper,Evaluation of Large Language Models via Coupled Token Generation,Nina L. Corvelo Benz; Stratis Tsirtsis; Eleni Straitouri; Ivi Chatzi; Ander Artola Velasco; Suhas Thejaswi; Manuel Gomez Rodriguez,,,causcale2026.txt
+1,2026,paper,Causal In-Context Learning in Transformers: Training Dynamics Across Heterogeneous Interventional Data,Shanyun Gao; Murat Kocaoglu; Qifan Song,,,causcale2026.txt
+1,2026,paper,Towards Understanding When Causal Structure Improves Robustness: Evidence from Generative Models,Manal Benhamza; Marianne Clausel; Myriam Tami,,,causcale2026.txt
+1,2026,paper,Neural Effect Modifier Search,Riccardo Cadei; Falco J. Bargagli-Stoffi; Francesco Locatello,,,causcale2026.txt
+1,2026,paper,Evaluating Counterfactual Data Augmentation in Reinforcement Learning,Shilpa Noushad; Sajan Kumar; Pratyush Uppuluri,,,causcale2026.txt
+1,2026,paper,"Same Meaning, Different Tokens: Tokenization-Induced Shifts in Representations and Predictions",Anthony Ragazzi; Eugene Santos,,,causcale2026.txt
+1,2026,paper,Provable Robustness to Spurious Correlations via Invariant Data For Robust Finetuning,Ruqi Bai; Yao Ji; Mingyu Kim; Easton Currie; Zeyu Zhou; David I. Inouye,,,causcale2026.txt
+1,2026,paper,An Empirical Evaluation of Model Completion for Causal Inference,Jiapeng Zhao; Elias Bareinboim; Rina Dechter,,,causcale2026.txt
+1,2026,paper,Causal Discovery Beyond Scaling: Mixed-Type DAG Learning with Native Missing-Data Inference,Amine M'Charrak; Tommaso Salvatori; Thomas Lukasiewicz,,,causcale2026.txt
+1,2026,paper,Feature-Conditioned Causal Temporal Representation Learning for Human Motion-Inspired Dynamics,Linghao Zeng; Alina Glushkova; Sotiris Manitsaris,,,causcale2026.txt
+1,2026,paper,CauScale: Neural Causal Discovery at Scale,Bo Peng; Sirui Chen; Jiaguo Tian; Yu Qiao; Chaochao Lu,,,causcale2026.txt
+1,2026,paper,Causal Reasoning in Pieces: Modular In-Context Learning for Causal Discovery,Kacper Kadziolka; Saber Salehkaleybar,,,causcale2026.txt
+1,2026,paper,Intervention-Based Stability as a Reliability Signal in Federated Graph Learning,Yashmi Kumarasiri,,,causcale2026.txt
+1,2026,paper,On the identifiability of causal graphs with multiple environments,Francesco Montagna,,,causcale2026.txt
+1,2026,paper,Demystifying amortized causal discovery with transformers,Francesco Montagna; Max Cairney-Leeming; Dhanya Sridhar; Francesco Locatello,,,causcale2026.txt
+1,2026,paper,Masking Unfairness: Hiding Causality within Zero ATE,Zou Yang; Sophia Xiao; Bijan Mazaheri,,,causcale2026.txt
+1,2026,paper,Scalable Neural Synthetic Control with Individual Counterfactuals under Hidden Confounding,Maha Ouali; Badih Ghattas; Emmanuel Flachaire; Philippe Charpentier; Laurent Bozzi,,,causcale2026.txt
+1,2026,session,Talks and panels,,,,causcale2026.txt
+1,2026,invited,Scaling Causal Reasoning,Mihaela van der Schaar,Talks and panels,,causcale2026.txt
+1,2026,invited,AI Measurement is a Causal Inference Problem,Sanmi Koyejo,Talks and panels,,causcale2026.txt
+1,2026,invited,Causal Inference in Scientific Experiments with Large Models,Francesco Locatello,Talks and panels,,causcale2026.txt
+1,2026,invited,Scalable Causal Discovery for Statistically Efficient Causal Inference,Sara Magliacane,Talks and panels,,causcale2026.txt
+1,2026,invited,Synthetic Experiments with Generative AI are Secretly Observational Studies,Alexander D'Amour,Talks and panels,,causcale2026.txt
+1,2026,panel,Panel Discussion,Alexander D'Amour; Francesco Locatello; Sara Magliacane; Chandler Squires,Talks and panels,,causcale2026.txt
+1,2026,session,Organizers,,,,causcale2026.txt
+1,2026,talk,Organizing committee,David I. Inouye (organizer); Bryon Aragam (organizer); Murat Kocaoglu (organizer),Organizers,,causcale2026.txt

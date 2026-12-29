@@ -1,0 +1,28 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: aistats                    # short id, lower case; ids of papers start with it ("aistats2025:004")
+short: AISTATS
+name: "International Conference on Artificial Intelligence and Statistics (AISTATS)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/AISTATS_atlas
+site: https://atlas-science.github.io/AISTATS_atlas/
+intro: >-
+  Every circle is a person who took part in AISTATS (the International Conference on Artificial Intelligence and Statistics).
+  Statistics draws conclusions from data that are never complete or exact; artificial intelligence makes computers learn from
+  such data. AISTATS brings the two together. For example: from the records of a thousand patients, how sure can a computer be
+  that a new patient is ill? The first meeting was in 1985; the papers here start with 1995.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at AISTATS.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every author an id of their own,
+  so two people with the same name stay two circles, and from the open proceedings (PMLR); the sessions, invited talks and
+  tutorials come from the web sites of the conferences.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the meetings of 1985, 1989, 1991 and 1993 (only books of selected papers were printed), the invited talks and sessions of
+  2007, the sessions of 1995, 1997, 2003, 2005 and 2020, the session chairs of 1995-1997, 2001-2007, 2017, 2019-2023 and 2025,
+  the titles of the invited talks of 2003 and 2026. The papers of 2026 are not in dblp yet, so a few of their authors have no dblp page.
+talks_note: >-
+  Posters with the latest news, journal papers, invited talks, panels and tutorials are shown with a label and
+  counted apart from the papers; choose what to see in the list “Show”. A paper with a session was given as a talk; the others were posters.

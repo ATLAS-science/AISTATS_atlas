@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Interpretable Multivariate Conformal Prediction with Balanced and Jointly Calibrated Rectangular Envelopes,Nabil Alami; Rafael Izbicki; Souhaib Ben Taieb,,,calibrationws2026.txt
+1,2026,paper,Calibration Collapse Under Sycophancy Fine-Tuning: How Reward Hacking Breaks Uncertainty Quantification in LLMs,Subramanyam Sahoo,,,calibrationws2026.txt
+1,2026,paper,Full Conformal Prediction under Stochastic Non-Conformity Measure,Thanawat Sornwanee,,,calibrationws2026.txt
+1,2026,paper,SPACR: Single-Pass Adaptive Training of Uncertainty-Aware Conformal Regressors,Soundouss Messoudi; Sylvain Rousseau; Sebastien Destercke,,,calibrationws2026.txt
+1,2026,paper,On the Global and Local Calibration of Graph Neural Networks,Francesco Ferrini; Veronica Lachi; Antonio Longa; Cesare Barbera; Andrea Pugnana; Andrea Passerini; Manfred Jaeger,,,calibrationws2026.txt
+1,2026,paper,Calibrating the Calibration Tester: Optimal Binning and Minimax Calibration Testing for Continuous Predictive Models,Alon Kipnis,,,calibrationws2026.txt
+1,2026,paper,"Same Graph, Different Likelihoods: Calibration of Autoregressive Graph Generators via Permutation-Equivalent Encodings",Laurits Fredsgaard; Aaron Thomas; Michael Riis Andersen; Mikkel N. Schmidt; Mahito Sugiyama,,,calibrationws2026.txt
+1,2026,paper,Multi-Class Classification with Abstention Based on Crammer–Singer Surrogate with Linear Growth Rate,Hongyu Zhang; Han Bao; Junya Honda,,,calibrationws2026.txt
+1,2026,paper,Bounding Worst-Case Calibration Error in OOD Detection Under Distribution Shift,Claudio Cesar Claros-Olivares; Austin J. Brockmeier,,,calibrationws2026.txt
+1,2026,paper,From Entropy to Calibrated Uncertainty: Training Language Models to Reason About Uncertainty,Azza Jenane; Nassim Walha; Lukas Kuhn; Florian Buettner,,,calibrationws2026.txt
+1,2026,paper,"Bridging the ""Predictability Desert"": A Probabilistic Bias Correction Framework for AI and Dynamical Subseasonal Forecasts",Hannah Guan; Soukayna Mouatadid; Paulo Orenstein; Judah Cohen; Haiyu Dong; Genevieve Elaine Flaspohler; Alex Xijie Lu; Jonathan A. Weyn; Lester Mackey,,,calibrationws2026.txt
+1,2026,paper,Threshold Calibration: Making All Large Predicted Probabilities Trustworthy,Alexandru Lopotenco; Edgar Dobriban,,,calibrationws2026.txt
+1,2026,paper,Auditing the Performance and Calibration of Multi-Modal Large Language Models,Brendan Kennedy; Lauren Phillips; Sai Munikoti; Sameera Horawalavithana; Ian Stewart; Karl Pazdernik,,,calibrationws2026.txt
+1,2026,paper,Calibration in Context: A Case Study with Score Decompositions,Johannes Resin,,,calibrationws2026.txt
+1,2026,paper,Calibrated Multivariate Distributional Regression with Pre-Rank Regularization,Aya Laajil; Elnura Zhalieva; Naomi Desobry; Souhaib Ben Taieb,,,calibrationws2026.txt
+1,2026,paper,Where to Drop: Tuning Monte Carlo Dropout for Uncertainty Calibration in Image Classification,Lina Benyamina; Emilien Jemelen,,,calibrationws2026.txt
+1,2026,paper,Exploring Geometric Concentration for Quantifying Uncertainty in Scientific Image Caption Generation,Souradeep Chattopadhyay; Brendan Kennedy; Sai Munikoti; Karl Pazdernik; Soumik Sarkar,,,calibrationws2026.txt
+1,2026,paper,A Variational Estimator for Calibration Errors,Eugène Berta; Sacha Braun; David Holzmüller; Michael Jordan; Francis Bach,,,calibrationws2026.txt
+1,2026,paper,On the Calibration of Isotonic Distributional Regression,Tobias Biegert; Johannes Resin; Alexander I. Jordan; Sebastian Lerch,,,calibrationws2026.txt
+1,2026,paper,On Sharpness Diagrams,Alexander I. Jordan,,,calibrationws2026.txt
+1,2026,paper,Dirichlet Calibration Goes Local,Cesare Barbera; Lorenzo Perini; Giovanni De Toni; Andrea Passerini; Andrea Pugnana,,,calibrationws2026.txt
+1,2026,paper,Online Conformal Prediction via Universal Portfolio Algorithm,Tuo Liu; Edgar Dobriban; Francesco Orabona,,,calibrationws2026.txt
+1,2026,paper,When Synthetic Data Is Enough: Calibration for Tabular Model Ranking,Gennadii Filatov; Irina Deeva,,,calibrationws2026.txt
+1,2026,paper,When Does Calibration Matter for Safe Model Routing? Conformal Risk Control Under Imperfect Gate Calibration,Iqtedar Uddin; Mazin Khider; André Bauer,,,calibrationws2026.txt
+1,2026,paper,Demographic Calibration of Vision-Language Models for Dermatology,Sonnet Xu; Roxana Daneshjou,,,calibrationws2026.txt
+1,2026,paper,Calibrated Regression-as-Classification for Probabilistic Forecasting,Jef Jonkers; Glenn Van Wallendael; Luc Duchateau; Sofie Van Hoecke,,,calibrationws2026.txt
+1,2026,paper,Conformal Robust Optimization and Satisficing for Prescriptive Analytics with Black-Box Predictors,Lingjie Zhao; Hansheng Jiang; Wei Qi,,,calibrationws2026.txt
+1,2026,paper,Reward Calibration Beyond the Convex Hull: Depth-Based Feasibility and Regularized Exponential Tilting for Generative Models,Manoj Saravanan; Rohit Kumar Salla,,,calibrationws2026.txt
+1,2026,paper,Beyond Accuracy: Controlling Broad Error Types in Selective Classification,Emilien Jemelen; Sandrine Katsahian; Francisco Orchard; Agathe Guilloux,,,calibrationws2026.txt
+1,2026,paper,Conformal Calibration from Unlabelled Pools,Kianoosh Ashouritaklimi,,,calibrationws2026.txt
+1,2026,paper,Calibrated Multi-Level Quantile Forecasting,Tiffany Ding; Isaac Gibbs; Ryan Tibshirani,,,calibrationws2026.txt
+1,2026,paper,Towards a Venn-Abers Calibration Method for Object Detectors,Bruce Cyusa Mukama; Soundouss Messoudi; Sylvain Rousseau; Sebastien Destercke,,,calibrationws2026.txt
+1,2026,paper,On the calibration of survival models with competing risks,Julie Alberge; Tristan Haugomat; Gaël Varoquaux; Judith Abécassis,,,calibrationws2026.txt
+1,2026,paper,Policy-Oriented Binary Classification: Improving (KD-)CART Final Splits for Subpopulation Targeting,Bill Wang; Zhenbang Jiao; Fangyi Wang,,,calibrationws2026.txt
+1,2026,paper,Scalable Utility-Aware multiclass calibration,Mahmoud Hegazy; Michael Jordan; Aymeric Dieuleveut,,,calibrationws2026.txt
+1,2026,paper,Brenier Isotonic Regression,Han Bao; Amirreza Eshraghi; Yutong Wang,,,calibrationws2026.txt
+1,2026,paper,Patch2Loc: Learning to Localize Patches for Unsupervised Brain Lesion Detection,Hassan Baker; Austin J. Brockmeier,,,calibrationws2026.txt
+1,2026,paper,Calibrated Predictive Lower Bounds on Time-to-Unsafe-Sampling in LLMs,Hen Davidov; Shai Feldman; Gilad Freidkin; Yaniv Romano,,,calibrationws2026.txt
+1,2026,paper,Computationally Lightweight Classifiers with Frequentist Bounds on Prediction Errors,Shreeram Murali; Cristian Rojas; Dominik Baumann,,,calibrationws2026.txt
+1,2026,paper,Structured Matrix Scaling for Multi-Class Calibration,Eugène Berta; David Holzmüller; Michael Jordan; Francis Bach,,,calibrationws2026.txt
+1,2026,paper,Panprediction: Optimal Predictions for Any Downstream Task and Loss,Sivaraman Balakrishnan; Nika Haghtalab; Daniel Hsu; Brian Lee; Eric Zhao,,,calibrationws2026.txt
+1,2026,paper,Regularizing attention scores with bootstrapping,Neo Christopher Chung; Maxim Laletin,,,calibrationws2026.txt
+1,2026,paper,Multiclass Local Calibration with the Jensen-Shannon Distance,Cesare Barbera; Lorenzo Perini; Giovanni De Toni; Andrea Passerini; Andrea Pugnana,,,calibrationws2026.txt
+1,2026,session,Talks and panels,,,,calibrationws2026.txt
+1,2026,invited,Towards Trustworthy Patient-level Predictions: A Multiverse of Uncertainty and Heterogeneity,Ewout W. Steyerberg,Talks and panels,,calibrationws2026.txt
+1,2026,invited,Multi-objective Learning: An Algorithmic Toolbox for Optimal Predictions on any Downstream Task and Loss,Nika Haghtalab,Talks and panels,,calibrationws2026.txt
+1,2026,invited,Leveraging Calibrated Uncertainty Estimates for Biomedical Applications,Florian Buettner,Talks and panels,,calibrationws2026.txt
+1,2026,invited,Calibration of Probabilistic Predictions,Johanna F. Ziegel,Talks and panels,,calibrationws2026.txt
+1,2026,talk,"Foundations of Calibration, Metrics, and Open Questions (tutorial)",Peter Flach,Talks and panels,,calibrationws2026.txt
+1,2026,session,Organizers,,,,calibrationws2026.txt
+1,2026,talk,Organizing committee,Sebastian G. Gruber (organizer); Teodora Popordanoska (organizer); Yifan Wu (organizer); Eugène Berta (organizer); Francis Bach (organizer); Edgar Dobriban (organizer),Organizers,,calibrationws2026.txt

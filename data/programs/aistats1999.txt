@@ -1,0 +1,62 @@
+# AISTATS 1999
+# source: https://dblp.org/db/conf/aistats/ (dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+# source: https://proceedings.mlr.press/r2/ (the contents page of the proceedings, read 2026-12-29)
+# source: https://aistats.org/aistats1999/ (the programme: sessions, invited talks, tutorials, read 2026-12-29)
+Model choice: A minimum posterior predictive loss approach | Sujit Kumar Ghosh {Sujit Kumar Ghosh Dblpbgcxejhh}; Alan E. Gelfand {Alan E. Gelfand Dblpjaxbejj}
+A bayesian model for collaborative filtering | Yung-Hsin Chien {Yung-Hsin Chien Dblpbgcxejce}; Edward I. George {Edward I. George Dblphaxfddj}
+Model folding for data subject to nonresponse | Paola Sebastiani {Paola Sebastiani Dblpsxpaolasebastiani}; Marco Ramoni {Marco Ramoni Dblprxmarcoramoni}
+Relaxing the local independence assumption for quantitative learning in acyclic directed graphical models through hierarchical partition models | Daniela Golinelli {Daniela Golinelli Dblpbgcxejbf}; David Madigan {David Madigan Dblpccxbijb}; Guido Consonni {Guido Consonni Dblpcaxfafj}
+Joint probabilistic clustering of multivariate and sequential data | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+Transfer of information between system and evidence models | Russell G. Almond {Russell G. Almond Dblpdfxddba}; Edward Herskovits {Edward Herskovits Dblpbcxggcc}; Robert J. Mislevy {Robert J. Mislevy Dblpdcxchjh}; Linda Stienberg {Linda Stienberg Dblpbgcxejgj}
+Testing regression models with fewer regressors | Judea Pearl {Judea Pearl Dblppxjudeapearl}; Peyman Meshkat {Peyman Meshkat Dblpbgcxejfi}
+Local experts combination through density decomposition | Ahmed Rida {Ahmed Rida Dblpchxfbfh}; Abderrahim Labbi {Abderrahim Labbi Dblpjbxdha}; Christian Pellegrini {Christian Pellegrini Dblpiixefha}
+Parameter learning from incomplete data for Bayesian networks | Robert G. Cowell {Robert G. Cowell Dblpegxcijd}
+Learning extensible multi-entity directed graphical models | Kathryn Blackmond Laskey {Kathryn B. Laskey Dblpfcxdjdj}
+Exploring the robustness of Bayesian and information-theoretic methods for predictive inference | Petri Kontkanen {Petri Kontkanen Dblpkxpetrikontkanen}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}; Tomi Silander {Tomi Silander Dblpbhxebji}; Henry Tirri {Henry Tirri Dblptxhenrytirri}
+A learning rule based method of feature extraction with application to acoustic signal classification | Michael Larkin {Michael Larkin Dblpbgcxejid}
+Learning augmented Bayesian classifiers: A comparison of distribution-based and classification-based approaches | Eamonn J. Keogh {Eamonn J. Keogh Dblpkxeamonnjkeogh}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Efficient optimization of large k real-time control algorithm | Peter J. Schubert {Peter J. Schubert Dblpbgcxejgb}; Daniel H. Loughlin {Daniel H. Loughlin Dblphcxefbf}
+Entropy-driven inference and inconsistency | Wilhelm Rödder {Wilhelm Rödder Dblpffxhic}; Longgui Xu {Longgui Xu Dblpbgcxejad}
+A latent variable model for multivariate discretization | Stefano Monti {Stefano Monti Dblpjfxgjba}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}
+Geometry, moments and Bayesian networks with hidden variables | Raffaella Settimi {Raffaella Settimi Dblpbgxdacc}; Jim Q. Smith {Jim Q. Smith Dblpabxgii}
+Analysis of multivariate time series via a hidden graphical model | Elena Stanghellini {Elena Stanghellini Dblpbgcxejdh}; Joe Whittaker {Joe Whittaker Dblpcbxejce}
+Learned models for continuous planning | Matthew D. Schmill {Matthew D. Schmill Dblpbexhff}; Tim Oates {Tim Oates Dblpdexdice}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+Structure optimization of density estimation models applied to regression problems with dynamic noise | Martin Kreutz {Martin Kreutz Dblpajxcfie}; Anja M. Reimetz {Anja M. Reimetz Dblpbjxfice}; Bernhard Sendhoff {Bernhard Sendhoff Dblpsxbernhardsendhoff}; Claus Weihs {Claus Weihs Dblpfgxfijg}; Werner von Seelen {Werner von Seelen Dblpebxjai}
+Statistical challenges to inductive inference in linked data | David D. Jensen {David D. Jensen Dblpdixici}
+Learning conditional probabilities from incomplete databases - An experimental comparison | Marco Ramoni {Marco Ramoni Dblprxmarcoramoni}; Paola Sebastiani {Paola Sebastiani Dblpsxpaolasebastiani}
+On the application of the bootstrap for computing confidence measures on features of induced Bayesian networks | Nir Friedman {Nir Friedman Dblpigxcej}; Moisés Goldszmidt {Moisés Goldszmidt Dblpdhxbcii}; Abraham J. Wyner {Abraham J. Wyner Dblpadxcidd}
+The exploration of new methods for learning in binary Boltzmann machines | Keith Humphreys {Keith Humphreys Dblpbixddg}; D. M. Titterington {D. M. Titterington Dblptxdmtitterington}
+Mixture model clustering with the multimix program | Murray A. Jorgensen {Murray A. Jorgensen Dblphhxbdai}; Lynette A. Hunt {Lynette A. Hunt Dblpebxfifi}
+Visual design support for probabilistic network application | Axel Vogler {Axel Vogler Dblphexgddh}
+@session Model Choice | Thomas Richardson {Thomas S. Richardson Dblpcixecidyb}
+A note on the comparison of polynomial selection methods | Murlikrishna Viswanathan {Murlikrishna Viswanathan Dblpjbxejeb}; Chris S. Wallace {Chris S. Wallace Dblpigxcijj}
+Process-oriented evaluation: The next step | Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Pattern discovery via entropy minimization | Matthew Brand {Matthew Brand Dblpejxdicj}
+@session Latent variables | Kathryn B. Laskey {Kathryn B. Laskey Dblpfcxdjdj}
+Tractable structure search in the presence of latent variables | Thomas Richardson {Thomas S. Richardson Dblpcixecidyb}; Heiko Bailer {Heiko Bailer Dblpbgcxfabc}; Moulinath Banarjees {Moulinath Banarjees Dblpbgcxejfd}
+On the geometry of DAG models with hidden variables | Dan Geiger {Dan Geiger Dblpdixbcje}; David Heckerman {David Heckerman Dblphxdavidheckerman}; Henry King {Henry King Dblpbcjxhcii}; Christopher Meek {Christopher Meek Dblpmxchristophermeek}
+@session Theory | David Madigan {David Madigan Dblpccxbijb}
+Hierarchical mixtures-of-experts for generalized linear models: some results on denseness and consistency | Wenxin Jiang {Wenxin Jiang Dblphbxceacyd}; Martin A. Tanner {Martin A. Tanner Dblpibxbbge}
+Conditional products: An alternative approach to conditional independence | A. Philip Dawid {A. Philip Dawid Dblpgfxffie}; Milan Studený {Milan Studený Dblpdexfadd}
+@session Regression | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+Boosting methodology for regression problems | Greg Ridgeway {Greg Ridgeway Dblpiixbcef}; David Madigan {David Madigan Dblpccxbijb}; Thomas Richardson {Thomas S. Richardson Dblpcixecidyb}
+Probabilistic kernel regression models | Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}; David Haussler {David Haussler Dblphxdavidhaussler}
+@session Computational Methods | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+Efficient mining of statistical dependencies | Tim Oates {Tim Oates Dblpdexdice}; Matthew D. Schmill {Matthew D. Schmill Dblpbexhff}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Casey Durfee {Casey Durfee Dblpbgcxejcb}
+Efficient learning using constrained sufficient statistics | Nir Friedman {Nir Friedman Dblpigxcej}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}
+@session Applications | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+Bayesian graphical models, intention-to-treat, and the rubin causal Model | David Madigan {David Madigan Dblpccxbijb}
+Geometric modeling of a nuclear environment | Jan De Geeter {Jan De Geeter Dblpjbxfcf}; Marc Decréton {Marc Decréton Dblpcgxgjj}; Joris De Schutter {Joris De Schutter Dblphfxjdi}; Herman Bruyninckx {Herman Bruyninckx Dblpjcxebff}; Hendrik Van Brussel {Hendrik Van Brussel Dblpbexchdf}
+Modeling decision tree performance with the power law | Lewis J. Frey {Lewis J. Frey Dblpgaxjcb}; Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}
+Causal Mechanisms and Classification Trees for Predicting Chemical Carcinogens | Louis Anthony Cox Jr. {Louis Anthony Cox Jr. Dblpffxefgd}
+An experiment in causal discovery using a pneumona database | Peter Spirtes {Peter Spirtes Dblpihxdffa}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}
+@session Inference | Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}
+Stochastic local search for Bayesian network | Kalev Kask {Kalev Kask Dblpaexgbcc}; Rina Dechter {Rina Dechter Dblpdxrdechter}
+Mean field inference in a general probabilistic setting | Michael Haft {Michael Haft Dblpiixjdg}; Reimar Hofmann {Reimar Hofmann Dblpiaxcaeg}; Volker Tresp {Volker Tresp Dblptxvolkertresp}
+Hierarchical IFA Belief Networks | Hagai Attias {Hagai Attias Dblpaxhtattias}
+@session Invited Talks |
+@invited Banquet talk by Edward George | Edward I. George {Edward I. George Dblphaxfddj}
+@session Tutorials |
+@talk Information Access and Retrieval | Susan Dumais {Susan Dumais Dblpdxsusantdumais}
+@talk Bayesian Statistical Analysis | David Spiegelhalter {David Spiegelhalter Dblpicxbbfe}
+@talk Additive Logistic Regression: A Statistical View of Boosting | Trevor Hastie {Trevor Hastie Dblphxtrevorhastie}

@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,An Active Learning Algorithm Based on Parzen Window Classification,Liang Lan; Haidong Shi; Zhuang Wang; Slobodan Vucetic,,,aled2010.txt
+1,2010,paper,Inspecting Sample Reusability for Active Learning,Katrin Tomanek; Katharina Morik,,,aled2010.txt
+1,2010,paper,Active Batch Learning with Stochastic Query-by-Forest (SQBF),Alexander Borisov; Eugene Tuv; George C. Runger,,,aled2010.txt
+1,2010,paper,Results of the Active Learning Challenge,Isabelle Guyon; Gavin C. Cawley; Gideon Dror; Vincent Lemaire,,,aled2010.txt
+1,2010,paper,Autonomous Experimentation:Active Learning for Enzyme Response Characterisation,Chris Lovell; Gareth L. Jones; Steve R. Gunn; Klaus-Peter Zauner,,,aled2010.txt
+1,2010,paper,Managing Uncertainty within the KTD Framework,Matthieu Geist; Olivier Pietquin,,,aled2010.txt
+1,2010,paper,Baseline Methods for Active Learning,Gavin C. Cawley,,,aled2010.txt
+1,2010,paper,Stochastic Semi-supervised Learning on Partially Labeled Imbalanced Data,J. Xie; T. Xiong,,,aled2010.txt
+1,2010,paper,Active Learning with Clustering,Zalán Bodó; Zsolt Minier; Lehel Csató,,,aled2010.txt
+1,2010,paper,From Theories to Queries: Active Learning in Practice,Burr Settles,,,aled2010.txt
+1,2010,paper,Active Learning for Unbalanced Data in the Challenge with Multiple Models and Biasing,Yukun Chen; Subramani Mani,,,aled2010.txt
+1,2010,paper,Active Learning and Experimental Design with SVMs,C.-H. Ho; M.-H. Tsai; C.-J. Lin,,,aled2010.txt
+1,2010,session,Organizers,,,,aled2010.txt
+1,2010,talk,Organizing committee,Isabelle Guyon (organizer); Gavin C. Cawley (organizer); Gideon Dror (organizer); Vincent Lemaire (organizer); Alexander R. Statnikov (organizer),Organizers,,aled2010.txt

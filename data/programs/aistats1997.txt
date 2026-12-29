@@ -1,0 +1,70 @@
+# AISTATS 1997
+# source: https://dblp.org/db/conf/aistats/ (dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+# source: https://proceedings.mlr.press/r1/ (the contents page of the proceedings, read 2026-12-29)
+# source: https://aistats.org/aistats1997/ (the programme: sessions, invited talks, tutorials, read 2026-12-29)
+# GAP: no sessions (the web site has no programme with the names of the sessions).
+# GAP: no session chairs.
+# front matter, left out: Preface
+Intelligent Support of Secondary Data Analysis | Russell G. Almond {Russell G. Almond Dblpdfxddba}
+Graphical Model Based Computer Adaptive Testing | Russell G. Almond {Russell G. Almond Dblpdfxddba}; Robert J. Mislevy {Robert J. Mislevy Dblpdcxchjh}
+Finding Overlapping Distributions with MML | Rohan A. Baxter {Rohan A. Baxter Dblpbxrohanabaxter}; Jonathan J. Oliver {Jonathan J. Oliver Dblpahxgdha}
+Markov chain Monte Carlo methods for decision analysis | Concha Bielza {Concha Bielza Dblpbgxffce}; Peter Müller {Peter Müller Dblpmxpmullerd}; David Ríos Insua {David Ríos Insua Dblpdjxcabb}
+A Comparison of Decision Trees, Influence Diagrams and Valuation Networks for Asymmetric Decision Problems | Concha Bielza {Concha Bielza Dblpbgxffce}; Prakash P. Shenoy {Prakash P. Shenoy Dblpjjxfedi}
+Integrating Signal and Language Context to Improve Handwritten Phrase Recognition: Alternative Approaches | Djamel Bouchaffra {Djamel Bouchaffra Dblpfexbbga}; Eugene Koontz {Eugene Koontz Dblpfhxfaad}; Venu Krpasundar {Venu Krpasundar Dblpcgxcjia}; Rohini K. Srihari {Rohini K. Srihari Dblpfjxgihh}; Sargur N. Srihari {Sargur N. Srihari Dblpsxsargurnsrihari}
+Using Prediction to Improve Combinatorial Optimization Search | Justin A. Boyan {Justin A. Boyan Dblpdcxgae}; Andrew W. Moore {Andrew W. Moore Dblpjfxcchjyb}
+Comparing Tree-Simplification Procedures | Leonard A. Breslow {Leonard A. Breslow Dblpcixhjbi}; David W. Aha {David W. Aha Dblpcfxffh}
+A Forward Monte Carlo Method for Solving Influence Diagrams using local Computation | John M. Charnes {John M. Charnes Dblpcdxdaae}; Prakash P. Shenoy {Prakash P. Shenoy Dblpjjxfedi}
+An Algorithm for Bayesian Network Construction from Data | Jie Cheng {Jie Cheng Dblpjaxbefh}; David A. Bell {David A. Bell Dblpbxdavidabell}; Weiru Liu {Weiru Liu Dblplxweiruliu}
+A Bayesian approach to CART | Hugh A. Chipman {Hugh A. Chipman Dblphexgef}; Edward I. George {Edward I. George Dblphaxfddj}; Robert E. McCulloch {Robert E. McCulloch Dblpefxgheh}
+Strategies for Model Mixing in Generalized Linear Models | Merlise A. Clyde {Merlise A. Clyde Dblpfjxdhfa}
+Overfitting Explained | Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; David D. Jensen {David D. Jensen Dblpdixici}
+Using Classification Trees to Improve Causal Inferences in Observational Studies | Louis Anthony Cox Jr. {Louis Anthony Cox Jr. Dblpffxefgd}
+Dataset Cataloging Metadata for Machine Learning Applications Research | Sally Jo Cunningham {Sally Jo Cunningham Dblpcxsjcunningham}
+PAC Learning with Constant-Partition Classification Noise and Applications to Decision Tree Induction | Scott E. Decatur {Scott E. Decatur Dblpdcxcdce}
+Bayesian Model Averaging in Rule Induction | Pedro Domingos {Pedro Domingos Dblpcfjxjjcc}
+Memory Based Stochastic Optimization for Validation and Tuning of Function Approximators | Artur Dubrawski {Artur Dubrawski Dblphgxei}; Jeff Schneider {Jeff G. Schneider Dblpdixceh}
+Inductive Inference of First-Order Models from Numeric-Symbolic Data | Floriana Esposito {Floriana Esposito Dblpgixgjgb}; Sergio Caggese {Sergio Caggese Dblphixdgcd}; Donato Malerba {Donato Malerba Dblpmxdonatomalerba}; Giovanni Semeraro {Giovanni Semeraro Dblpebxeeg}
+Leaming Influence Diagram from Data | Kazuo J. Ezawa {Kazuo J. Ezawa Dblpajxehfc}; Narendra K. Gupta {Narendra K. Gupta Dblpbgxjcjg}
+Inference using Probabilistic Concept Trees | Douglas H. Fisher {Douglas H. Fisher Dblpjgxbbdb}; Douglas A. Talbert {Douglas A. Talbert Dblpfgxjad}
+A Characterization of Bayesian Network Structures and its Application to Leaming | James I. G. Forbes {James I. G. Forbes Dblpdhjxfjja}
+Variational Inference for continuous Sigmoidal Bayesian Networks | Brendan J. Frey {Brendan J. Frey Dblpbfxbbfj}
+Multivariate Density Factorization for Independent Component Analysis: An Unsupervised Artificial Neural Network Approach | Mark Girolami {Mark A. Girolami Dblpgxmarkagirolami}; Colin Fyfe {Colin Fyfe Dblpddxfdag}
+Intelligent Assistant for Computational Scientists: Integrated Modelling, Experimentation and Analysis | Dawn E. Gregory {Dawn E. Gregory Dblpcdxdiea}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+On Predictive Classification of Binary Vectors | Mats Gyllenberg {Mats Gyllenberg Dblpehxdiji}; Timo Koski {Timo Koski Dblpedxjff}
+Asessing and Improving Classification Rules | David J. Hand {David J. Hand Dblpgfxdhcb}; Keming Yu {Keming Yu Dblpbfxhgab}; Niall M. Adams {Niall M. Adams Dblphgxgdff}
+Robust Interpretation of Neural Network models | Orna Intrator {Orna Intrator Dblpcgfxeibj}; Nathan Intrator {Nathan Intrator Dblpihxedda}
+Wavelet based Random Densities | David Ríos Insua {David Ríos Insua Dblpdjxcabb}; Brani Vidakovic {Brani Vidakovic Dblpcgxfcfa}
+A Comparison of Scientific and Engineering Criteria for Bayesian Model Selection | David Heckerman {David Heckerman Dblphxdavidheckerman}; David Maxwell Chickering {David Maxwell Chickering Dblpcxdavidmaxwellchickering}
+A Variational Approach to Bayesian Logistic Regression Models and their Extensions | Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Adjusting for Multiple Testing in Decision Tree Pruning | David D. Jensen {David D. Jensen Dblpdixici}
+Bayesian Information Retrieval: Preliminary Evaluation | Michelle Keim {Michelle Keim Dblpdhjxgcej}; David D. Lewis {David D. Lewis Dblplxdaviddlewis}; David Madigan {David Madigan Dblpccxbijb}
+Comparing Predictive Inference Methods for Discrete Domains | Petri Kontkanen {Petri Kontkanen Dblpkxpetrikontkanen}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}; Tomi Silander {Tomi Silander Dblpbhxebji}; Henry Tirri {Henry Tirri Dblptxhenrytirri}; Peter Grünwald {Peter Grunwald Dblpgxpgrunwald}
+Approximate Inference and Forecast Algorithms in Graphical Models for Partially Observed Dynamic Systems | Alberto Lekuona {Alberto Lekuona Dblpfgxbihh}; Beatriz Lacruz {Beatriz Lacruz Dblpchxeigh}; Pilar Lasala {Pilar Lasala Dblpbhxecaa}
+Conceptual Clustering with Numeric-and-Nominal Mixed Data - A New Similarity Based System | Cen Li {Cen Li Dblplxcenli}; Gautam Biswas {Gautam Biswas Dblpbfxgcec}
+How to Find Big-Oh in Your Data Set (and How Not To) | Catherine C. McGeoch {Catherine C. McGeoch Dblpmxcatherinecmcgeoch}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+An Objective Function for Belief Net Triangulation | Marina Meila {Marina Meila Dblpmxmarinameila}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Combining Neural Network Regression Estimates Using Principal Components | Christopher J. Merz {Christopher J. Merz Dblpaaxedii}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+A Family of Algorithms for Finding Temporal Structure in Data | Tim Oates {Tim Oates Dblpdexdice}; Matthew D. Schmill {Matthew D. Schmill Dblpbexhff}; David D. Jensen {David D. Jensen Dblpdixici}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+The Effects of Training Set Size on Decision Tree Complexity | Tim Oates {Tim Oates Dblpdexdice}; David D. Jensen {David D. Jensen Dblpdixici}
+Case-based Probability Factoring in Bayesian Belief Networks | Luigi Portinale {Luigi Portinale Dblpdjxdfgg}
+Robust Parameter Learning in Bayesian Networks with Missing Data | Marco Ramoni {Marco Ramoni Dblprxmarcoramoni}; Paola Sebastiani {Paola Sebastiani Dblpsxpaolasebastiani}
+Extensions of Undirected and Acyclic, Directed Graphical Models | Thomas S. Richardson {Thomas S. Richardson Dblpcixecidyb}
+A Note on Cyclic Graphs and Dynamical Feedback Systems | Thomas S. Richardson {Thomas S. Richardson Dblpcixecidyb}; Peter Spirtes {Peter Spirtes Dblpihxdffa}; Clark Glymour {Clark Glymour Dblpiixbg}
+Applying a Gaussian-Bernoulli Mixture Model Network to Binary and Continuous Missing Data in Medicine | David B. Rosen {David B. Rosen Dblphfxeaec}; Harry B. Burke {Harry B. Burke Dblpgdxfihd}
+Mixed Memory Markov Models | Lawrence K. Saul {Lawrence K. Saul Dblpggxggbb}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Estimating Latent Causal Inferences: Tetrad II model selection and Bayesian parameter estimation | Richard Scheines {Richard Scheines Dblpeexgeje}
+A Distance Metric for Classification Trees | William D. Shannon {William D. Shannon Dblphfxjfib}; David Banks {David Banks Dblpggxgjge}
+An Incremental Construction of a Nonparametric Regression Model | Jan Smid {Jan Smid Dblpfexfdjb}; Petr Volf {Petr Volf Dblpaixcjc}
+Cross-validated Likelihood for Model Selection in Unsupervised Learning | Padhraic Smyth {Padhraic Smyth Dblpsxpadhraicsmyth}
+Heuristic Greedy Search Algorithms for Latent Variable Models | Peter Spirtes {Peter Spirtes Dblpihxdffa}; Thomas S. Richardson {Thomas S. Richardson Dblpcixecidyb}; Christopher Meek {Christopher Meek Dblpmxchristophermeek}
+A Polynomial Time Algorithm for Determining DAG Equivalence in the Presence of Latent Variables and Selection Bias | Peter Spirtes {Peter Spirtes Dblpihxdffa}; Thomas S. Richardson {Thomas S. Richardson Dblpcixecidyb}
+Building an EDA Assistant: A Progress Report | Robert St. Amant {Robert St. Amant Dblpihxcdgg}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+On the Error Probability of Model Selection for Classification | Joe Suzuki {Joe Suzuki Dblpehxgbjd}
+Statistical Aspects of Classification in Drifting Populations | Charles C. Taylor {Charles C. Taylor Dblpgfxdcag}; Gholamreza Nakhaeizadeh {Gholamreza Nakhaeizadeh Dblpadxbbjd}; G. Kunisch {G. Kunisch Dblpdhjxgaag}
+MML Mixture Modelling of Multi-state, Poisson, vonMises circular and Gaussian Distributions | Chris S. Wallace {Chris S. Wallace Dblpigxcijj}; David L. Dowe {David L. Dowe Dblpdxdldowe}
+WWW Cache Layout to Ease Network Overload | Kenichi Yoshida {Kenichi Yoshida Dblpfdxgjad}
+@session Tutorials |
+@talk Conditional Independence for Statistics and AI | A. Philip Dawid {A. Philip Dawid Dblpgfxffie}
+@talk Bayesian Time Series Analysis and Forecasting | Mike West {Mike West Dblpjjxbgdh}
+@talk Learning in Information Agents | Tom M. Mitchell {Tom M. Mitchell Dblpibxbega}
+@talk Graphical Models, Neural Networks and Machine Learning Algorithms | Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}

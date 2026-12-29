@@ -1,0 +1,17 @@
+# ALED 2010, held with AISTATS 2010
+# source: https://proceedings.mlr.press/v16/ (read 2026-12-29)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+An Active Learning Algorithm Based on Parzen Window Classification | Liang Lan {Liang Lan Dblpfdxhgei}; Haidong Shi {Haidong Shi Dblpcjxbafej}; Zhuang Wang {Zhuang Wang Dblpaexgjic}; Slobodan Vucetic {Slobodan Vucetic Dblpbdxfhhg}
+Inspecting Sample Reusability for Active Learning | Katrin Tomanek {Katrin Tomanek Dblphdxhagd}; Katharina Morik {Katharina Morik Dblpmxkatharinamorik}
+Active Batch Learning with Stochastic Query-by-Forest (SQBF) | Alexander Borisov {Alexander Borisov Dblpfjxbed}; Eugene Tuv {Eugene Tuv Dblpgaxffbj}; George C. Runger {George C. Runger Dblpgjxfcgh}
+Results of the Active Learning Challenge | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg}; Gavin C. Cawley {Gavin C. Cawley Dblpfhxceid}; Gideon Dror {Gideon Dror Dblpagxgcbg}; Vincent Lemaire {Vincent Lemaire Dblpjgxeieayb}
+Autonomous Experimentation:Active Learning for Enzyme Response Characterisation | Chris Lovell {Chris Lovell Dblpdgxihdb}; Gareth L. Jones {Gareth L. Jones Dblpigxbaadbyb}; Steve R. Gunn {Steve R. Gunn Dblpfixcijf}; Klaus-Peter Zauner {Klaus-Peter Zauner Dblpjhxbgbg}
+Managing Uncertainty within the KTD Framework | Matthieu Geist {Matthieu Geist Dblpdixgfai}; Olivier Pietquin {Olivier Pietquin Dblpfixgcgj}
+Baseline Methods for Active Learning | Gavin C. Cawley {Gavin C. Cawley Dblpfhxceid}
+Stochastic Semi-supervised Learning on Partially Labeled Imbalanced Data | J. Xie {J. Xie Dblpfdxchfe}; T. Xiong {T. Xiong Dblpchxbafej}
+Active Learning with Clustering | Zalán Bodó {Zalán Bodó Dblpdexgehe}; Zsolt Minier {Zsolt Minier Dblpddxebh}; Lehel Csató {Lehel Csató Dblpjcxbjig}
+From Theories to Queries: Active Learning in Practice | Burr Settles {Burr Settles Dblpgcxdjad}
+Active Learning for Unbalanced Data in the Challenge with Multiple Models and Biasing | Yukun Chen {Yukun Chen Dblpehxbjbfyb}; Subramani Mani {Subramani Mani Dblpbcxdbcf}
+Active Learning and Experimental Design with SVMs | C.-H. Ho {C.-H. Ho Dblpebxbafej}; M.-H. Tsai {M.-H. Tsai Dblpjfxhdid}; C.-J. Lin {C.-J. Lin Dblpafxddhh}
+@session Organizers |
+@talk Organizing committee | Isabelle Guyon {Isabelle Guyon Dblpdbxgbhg} [organizer]; Gavin C. Cawley {Gavin C. Cawley Dblpfhxceid} [organizer]; Gideon Dror {Gideon Dror Dblpagxgcbg} [organizer]; Vincent Lemaire {Vincent Lemaire Dblpjgxeieayb} [organizer]; Alexander R. Statnikov {Alexander R. Statnikov Dblpfhxedeg} [organizer]
