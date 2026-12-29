@@ -1,0 +1,33 @@
+# Causality & AI Scaling 2026, held with AISTATS 2026
+# source: https://causcale.github.io/ (read 2026-12-29)
+Towards Understanding Out-of-Distribution Generalization for In-Context Learning via Low-Dimensional Subspaces | Soo Min Kwon {Soo Min Kwon Dblpcfgxcajd}; Alec S. Xu {Alec S. Xu Dblpdfjxhgfc}; Can Yaras {Can Yaras Dblpdcjxgfjg}; Laura Balzano {Laura Balzano Dblpcfxggcf}; Qing Qu {Qing Qu Dblpbchxgiheyb}
+Causal Inference with Time Series Foundation Models | Cyrus Illick {Cyrus Illick Dblpecgxhgge}; Saeyoung Rho {Saeyoung Rho Dblpbhjxehbg}; Vishal Misra {Vishal Misra Dblpcjxghce}
+Causal Sparse Concepts for Faithful Explanations of Large Models | Khalid Oublal {Khalid Oublal Dblpdcexigib}; Quentin Bouniot {Quentin Bouniot Dblpchbxhagj}; Qi Gan {Qi Gan Dblpfjxgadd}; Stephan Clémençon {Stephan Clémençon Dblpifxghbe}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+Does Persona Change Reasoning? A Causal Mediation Analysis of System Prompt Interventions | Aravilli Atchuta Ram {Aravilli Atchuta Ram Dblpeabxdecc}
+Scalable Policy Maximization Under Network Interference | Aidan Gleich {Aidan Gleich Dblpeajxbfgj}; Eric Laber {Eric Laber Dblpdgjxhgii}; Alexander Volfovsky {Alexander Volfovsky Dblpbiaxbahc}
+Evaluation of Large Language Models via Coupled Token Generation | Nina L. Corvelo Benz {Nina L. Corvelo Benz Dblpceexidhi}; Stratis Tsirtsis {Stratis Tsirtsis Dblpcfixdfjd}; Eleni Straitouri {Eleni Straitouri Dblpdacxegbj}; Ivi Chatzi {Ivi Chatzi Dblpdhbxedbc}; Ander Artola Velasco {Ander Artola Velasco Dblpdjjxdiac}; Suhas Thejaswi {Suhas Thejaswi Dblpccbxddij}; Manuel Gomez Rodriguez {Manuel Gomez Rodriguez Dblphdxicga}
+Causal In-Context Learning in Transformers: Training Dynamics Across Heterogeneous Interventional Data | Shanyun Gao {Shanyun Gao Dblpdgjxhbdb}; Murat Kocaoglu {Murat Kocaoglu Dblphexbbded}; Qifan Song {Qifan Song Dblpbiexadfb}
+Towards Understanding When Causal Structure Improves Robustness: Evidence from Generative Models | Manal Benhamza {Manal Benhamza Dblpebhxdefb}; Marianne Clausel {Marianne Clausel Dblpbccxdbgg}; Myriam Tami {Myriam Tami Dblpccixifdj}
+Neural Effect Modifier Search | Riccardo Cadei {Riccardo Cadei Dblpdahxfeic}; Falco J. Bargagli-Stoffi {Falco J. Bargagli-Stoffi Dblpeeaxaija}; Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+Evaluating Counterfactual Data Augmentation in Reinforcement Learning | Shilpa Noushad {Shilpa Noushad Dblpecjxegfb}; Sajan Kumar {Sajan Kumar Dblpecjxdeai}; Pratyush Uppuluri {Pratyush Uppuluri Dblpebexjgej}
+Same Meaning, Different Tokens: Tokenization-Induced Shifts in Representations and Predictions | Anthony Ragazzi {Anthony Ragazzi Dblpchjxjedd}; Eugene Santos {Eugene Santos Dblpfgxgehg}
+Provable Robustness to Spurious Correlations via Invariant Data For Robust Finetuning | Ruqi Bai {Ruqi Bai Dblpcibxjjeh}; Yao Ji {Yao Ji Dblpegxbadac}; Mingyu Kim {Mingyu Kim Dblpgexbagceyc}; Easton Currie; Zeyu Zhou {Zeyu Zhou Dblpcajxaejd}; David I. Inouye {David I. Inouye Dblphgxbaibh}
+An Empirical Evaluation of Model Completion for Causal Inference | Jiapeng Zhao {Jiapeng Zhao Dblpbigxjhcj}; Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}; Rina Dechter {Rina Dechter Dblpdxrdechter}
+Causal Discovery Beyond Scaling: Mixed-Type DAG Learning with Native Missing-Data Inference | Amine M'Charrak {Amine M'Charrak Dblpddaxdafj}; Tommaso Salvatori {Tommaso Salvatori Dblpchaxcabg}; Thomas Lukasiewicz {Thomas Lukasiewicz Dblplxthomaslukasiewicz}
+Feature-Conditioned Causal Temporal Representation Learning for Human Motion-Inspired Dynamics | Linghao Zeng {Linghao Zeng Dblpbiexahae}; Alina Glushkova {Alina Glushkova Dblpbehxecai}; Sotiris Manitsaris {Sotiris Manitsaris Dblpafxbiid}
+CauScale: Neural Causal Discovery at Scale | Bo Peng {Bo Peng Dblpadxfjfeybf}; Sirui Chen {Sirui Chen Dblpccjxjhhc}; Jiaguo Tian {Jiaguo Tian Dblpeabxibfd}; Yu Qiao {Yu Qiao Dblpqxyuqiaob}; Chaochao Lu {Chaochao Lu Dblpbecxchja}
+Causal Reasoning in Pieces: Modular In-Context Learning for Causal Discovery | Kacper Kadziolka {Kacper Kadziolka Dblpebdxghba}; Saber Salehkaleybar {Saber Salehkaleybar Dblpeexhjjh}
+Intervention-Based Stability as a Reliability Signal in Federated Graph Learning | Yashmi Kumarasiri
+On the identifiability of causal graphs with multiple environments | Francesco Montagna {Francesco Montagna Dblpdabxghha}
+Demystifying amortized causal discovery with transformers | Francesco Montagna {Francesco Montagna Dblpdabxghha}; Max Cairney-Leeming {Max Cairney-Leeming Dblpdeexhjab}; Dhanya Sridhar {Dhanya Sridhar Dblpbggxbhfc}; Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+Masking Unfairness: Hiding Causality within Zero ATE | Zou Yang {Zou Yang Dblpdbgxaadj}; Sophia Xiao {Sophia Xiao Dblpdfjxghfi}; Bijan Mazaheri {Bijan Mazaheri Dblpchaxdeja}
+Scalable Neural Synthetic Control with Individual Counterfactuals under Hidden Confounding | Maha Ouali {Maha Ouali Dblpeeaxfbcf}; Badih Ghattas {Badih Ghattas Dblpjgxdccg}; Emmanuel Flachaire {Emmanuel Flachaire Dblpegxbfi}; Philippe Charpentier {Philippe Charpentier Dblpbdexjjhb}; Laurent Bozzi {Laurent Bozzi Dblpcjbxajdj}
+@session Talks and panels |
+@invited Scaling Causal Reasoning | Mihaela van der Schaar {Mihaela van der Schaar Dblpsxmihaelavanderschaar}
+@invited AI Measurement is a Causal Inference Problem | Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}
+@invited Causal Inference in Scientific Experiments with Large Models | Francesco Locatello {Francesco Locatello Dblpbjfxgahe}
+@invited Scalable Causal Discovery for Statistically Efficient Causal Inference | Sara Magliacane {Sara Magliacane Dblpbcaxfcfg}
+@invited Synthetic Experiments with Generative AI are Secretly Observational Studies | Alexander D'Amour {Alexander D'Amour Dblpcajxeijc}
+@panel Panel Discussion | Alexander D'Amour {Alexander D'Amour Dblpcajxeijc}; Francesco Locatello {Francesco Locatello Dblpbjfxgahe}; Sara Magliacane {Sara Magliacane Dblpbcaxfcfg}; Chandler Squires {Chandler Squires Dblpcdbxhhae}
+@session Organizers |
+@talk Organizing committee | David Inouye {David I. Inouye Dblphgxbaibh} [organizer]; Bryon Aragam {Bryon Aragam Dblpbeaxhfge} [organizer]; Murat Kocaoglu {Murat Kocaoglu Dblphexbbded} [organizer]

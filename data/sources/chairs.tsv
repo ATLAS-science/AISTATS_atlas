@@ -1,0 +1,103 @@
+# year	session	chair. From the web sites of the conferences (read 2026-12-29).
+1999	Model Choice	Thomas Richardson#28/4283-1
+1999	Latent variables	Kathryn B. Laskey#52/3939
+1999	Theory	David Madigan#22/1891
+1999	Regression	Padhraic Smyth#s/PadhraicSmyth
+1999	Computational Methods	Padhraic Smyth#s/PadhraicSmyth
+1999	Inference	Gregory F. Cooper#96/2706
+1999	Applications	Douglas H. Fisher#96/1131
+2009	Probability Models	Neil D. Lawrence#l/NeilDLawrence
+2009	Planning and Control	Carlos Guestrin#38/769
+2009	Inference and Structure Learning	Mark A. Girolami#g/MarkAGirolami
+2009	Latent Force	David M. Blei#86/1910
+2009	Learning Theory	Koby Crammer#74/6961
+2009	Clustering and Co-Training	Marina Meila#m/MarinaMeila
+2009	Non Parametric Bayes	Ricardo Silva#09/3143
+2009	Network Inference	Alexander Ihler#39/1313
+2010	Network Models	Bernhard Schölkopf#97/119
+2010	Statistical Learning Theory	Yasemin Altun#85/3389
+2010	Bayesian nonparametrics and causal inference	Sonia Petrone#147/3890
+2010	Deep Learning	Yoshua Bengio#56/953
+2010	Approximate Inference	Amir Globerson#08/4162
+2010	Online Learning, Control & Information Theory	Aarti Singh#64/5328
+2010	Kernel Methods	Arthur Gretton#56/2574
+2010	Graphical Models and Causal Inference	Iain Murray#82/384
+2010	Low-rank Methods & Information Retrieval	Mahesan Niranjan#15/6640
+2012	Kernel Methods	Philipp Hennig#08/9077
+2012	Bayesian Inference	Zoubin Ghahramani#g/ZoubinGhahramani
+2012	Structure Learning and Sparsity	Jennifer G. Dy#24/6000
+2012	Scientific Computing & Speed Ups	Felix Agakov#18/3131
+2012	Clustering & Learning Theory	Shai Ben-David#15/6319
+2012	Feature Extraction and Bandits	Amos Storkey#13/4446
+2012	Sparse Analysis	Dirk Husmeier#34/5134
+2012	Multitask, Multiparty and Multilabels	Miguel Á. Carreira-Perpiñán#23/5257
+2012	Regression Modelling	John M. Winn#w/JohnMWinn
+2013	Learning Theory	Karthik Sridharan#s/KarthikSridharan
+2013	Bayesian Inference I	P. Richard Hahn#227/2604
+2013	Graphical Models	David Sontag#413/6262
+2013	Probability	Stéphan Clémençon#85/6714
+2013	Sparsity	Daryl Pregibon#02/4450
+2013	Bayesian Inference II	Emily B. Fox#68/1212
+2013	Efficient Learning and Inference	Geoffrey J. Gordon#41/487
+2013	Learning, Networks and Causality	Guillaume Bouchard#84/1386
+2014	Gaussian processes	Aki Vehtari#57/5480
+2014	Graphical models	Helene Massam#06/10843
+2014	Inference for data from mixed sources	Antti Honkela#h/AnttiHonkela
+2014	Scientific data analysis	Guido Sanguinetti#55/5566
+2014	Active and online learning	Marc Peter Deisenroth#76/5043
+2014	Deep and large-scale learning	Nir Ailon#86/6327
+2014	Kernel methods and matrix factorization	Matthew B. Blaschko#12/5233
+2014	Approximative inference and Monte Carlo methods	Christian P. Robert#20/5801
+2015	Oral Session 1	Joonseok Lee#77/1319
+2015	Oral Session 2	S. V. N. Vishwanathan#v/SVNVishwanathan
+2015	Oral Session 3	Guy Lebanon#31/4315
+2015	Oral Session 4	Houssam Nassif#49/7789
+2015	Oral Session 5	Houssam Nassif#49/7789
+2015	Oral Session 6	S. V. N. Vishwanathan#v/SVNVishwanathan
+2015	Oral Session 7	Joonseok Lee#77/1319
+2016	Gaussian processes	Aki Vehtari#57/5480
+2016	Deep learning and reinforcement learning	Byron Boots#27/1803
+2016	Monte Carlo methods for Bayesian inference	Lawrence M. Murray#68/3469
+2016	Graphical models	Dino Sejdinovic#31/1783
+2016	Theory of learning	Ambuj Tewari#24/567
+2016	Matrix and tensor methods	Yiming Ying#41/2012
+2016	Large-scale learning	Animashree Anandkumar#25/1529
+2016	Sensing and Information	Mladen Kolar#08/7068
+2016	Variational methods and point processes	Iain Murray#82/384
+2018	Statistics	Dirk Husmeier#34/5134
+2018	Online learning	Marc Peter Deisenroth#76/5043
+2018	Learning and Estimation	Isabel Valera#126/1768
+2018	Bayesian Methods	Barnabas Poczos#15/4829
+2018	Large Scale learning	Adrian Weller#73/8324
+2018	Approximate Inference	Matthew D. Hoffman#07/4433
+2018	Kernel Methods	Andrew Gordon Wilson#65/10453
+2018	Optimization	Simon Lacoste-Julien#94/446
+2011	Sparsity	H. Brendan McMahan#64/898
+2011	Graphical models and inference I	Adrian Dobra#77/4175
+2011	Graphical models and inference II	Pradeep Ravikumar#94/3594
+2011	Relational learning	David Wingate#14/5737
+2011	Bayesian nonparametrics and MCMC	Lawrence Carin#23/2168
+2011	No-regret and planning algorithms	Barnabas Poczos#15/4829
+2011	Factorization and dimensionality reduction	Ricardo Silva#09/3143
+2011	Deep Learning	Laurens van der Maaten#53/2650
+2024	Reinforcement Learning & Optimization	Ilija Bogunovic#142/2725
+2024	Optimization	Ali Vakilian#116/4679
+2024	Probabilistic Methods	Alexander Terenin#185/1040
+2024	Bandits & Causality	Cem Tekin#98/7659
+2024	Causality	Junpei Komiyama#137/4226
+2024	Applications	Gavin Kerrigan#274/1893
+2024	General Machine Learning	Guojun Zhang#56/4451
+2024	Deep Learning	Masashi Sugiyama#35/1228
+2024	Statistics	Aymeric Dieuleveut#176/5034
+2024	Trustworthy ML	Dennis Wei#59/8761
+2026	Bayesian & Probabilistic Modeling	Maurizio Filippone#35/5597
+2026	Learning Theory & High-Dimensional Statistics	Masashi Sugiyama#35/1228
+2026	Optimization, Training Methods & Learning Dynamics	Quentin Berthet#129/1262
+2026	Reinforcement Learning, Bandits & Online Decision-Making	Alberto Maria Metelli#209/4941
+2026	Deep Architectures, Transformers & Representation Learning	Guillaume Rabusseau#143/7327
+2026	Generative Modeling	Yingzhen Li#117/9230
+2026	Causality, Kernels & Statistical Testing	Ricardo Henao#27/3207
+2026	Robustness, Calibration, Privacy & Evaluation	Aymeric Dieuleveut#176/5034
+2011	Invited Talks	Neil D. Lawrence#l/NeilDLawrence;Yoshua Bengio#56/953
+2012	Invited Talks	Mark A. Girolami#g/MarkAGirolami;Neil D. Lawrence#l/NeilDLawrence;Bernhard Schölkopf#97/119
+2014	Keynotes	Jukka Corander#94/2872;Mark A. Girolami#g/MarkAGirolami;Samuel Kaski#64/5826

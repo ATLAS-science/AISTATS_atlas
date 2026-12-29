@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-borisov-dblpfjxbed, dblp: "59/143"}
+  - {id: name:alexander-r-statnikov-dblpfhxedeg, dblp: "57/4346"}
+  - {id: name:burr-settles-dblpgcxdjad, dblp: "62/3903"}
+  - {id: name:c-h-ho-dblpebxbafej, dblp: "41/10549"}
+  - {id: name:c-j-lin-dblpafxddhh, dblp: "05/3377"}
+  - {id: name:chris-lovell-dblpdgxihdb, dblp: "36/8731"}
+  - {id: name:eugene-tuv-dblpgaxffbj, dblp: "60/5519"}
+  - {id: name:gareth-l-jones-dblpigxbaadbyb, dblp: "86/10031-1"}
+  - {id: name:gavin-c-cawley-dblpfhxceid, dblp: "57/2483"}
+  - {id: name:george-c-runger-dblpgjxfcgh, dblp: "69/5267"}
+  - {id: name:gideon-dror-dblpagxgcbg, dblp: "06/6216"}
+  - {id: name:haidong-shi-dblpcjxbafej, dblp: "29/10549"}
+  - {id: name:isabelle-guyon-dblpdbxgbhg, dblp: "31/6176"}
+  - {id: name:j-xie-dblpfdxchfe, dblp: "53/2754"}
+  - {id: name:katharina-morik-dblpmxkatharinamorik, dblp: "m/KatharinaMorik"}
+  - {id: name:katrin-tomanek-dblphdxhagd, dblp: "73/7063"}
+  - {id: name:klaus-peter-zauner-dblpjhxbgbg, dblp: "97/1616"}
+  - {id: name:lehel-csato-dblpjcxbjig, dblp: "92/1986"}
+  - {id: name:liang-lan-dblpfdxhgei, dblp: "53/7648"}
+  - {id: name:m-h-tsai-dblpjfxhdid, dblp: "95/7383"}
+  - {id: name:matthieu-geist-dblpdixgfai, dblp: "38/6508"}
+  - {id: name:olivier-pietquin-dblpfixgcgj, dblp: "58/6269"}
+  - {id: name:slobodan-vucetic-dblpbdxfhhg, dblp: "13/5776"}
+  - {id: name:steve-r-gunn-dblpfixcijf, dblp: "58/2895"}
+  - {id: name:subramani-mani-dblpbcxdbcf, dblp: "12/3125"}
+  - {id: name:t-xiong-dblpchxbafej, dblp: "27/10549"}
+  - {id: name:vincent-lemaire-dblpjgxeieayb, dblp: "96/4840-1"}
+  - {id: name:yukun-chen-dblpehxbjbfyb, dblp: "47/1915-1"}
+  - {id: name:zalan-bodo-dblpdexgehe, dblp: "34/6474"}
+  - {id: name:zhuang-wang-dblpaexgjic, dblp: "04/6982"}
+  - {id: name:zsolt-minier-dblpddxebh, dblp: "33/417"}

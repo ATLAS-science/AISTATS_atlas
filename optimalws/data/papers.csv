@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles,Emanuel Sommer; Rickmer Schulte; Sarah Deubner; Julius Kobialka; David Rügamer,,,optimalws2026.txt
+1,2026,paper,A Distributional Optimisation Perspective on Ensemble Methods,Yan Lin; Congye Wang; Zheyang Shen; Matthew A Fisher; Chris J. Oates,,,optimalws2026.txt
+1,2026,paper,Sequential Updating of Predictively Oriented Posteriors,Zheyang Shen; Gerardo Duran-Martin; Chris J. Oates,,,optimalws2026.txt
+1,2026,paper,Even More Guarantees for Variational Inference in the Presence of Symmetries,Lena Zellinger; Antonio Vergari,,,optimalws2026.txt
+1,2026,paper,A Predictive View on Streaming Hidden Markov Models,Gerardo Duran-Martin,,,optimalws2026.txt
+1,2026,paper,Addressing Stochastic Rising Bandits with Thompson Sampling,Marco Fiandri; Francesco Trovò; Alberto Maria Metelli,,,optimalws2026.txt
+1,2026,paper,Axiomatizing Tempered Bayesian Updating via Local Likelihood Transformations,Yutong Zhang; Yaoran Yang,,,optimalws2026.txt
+1,2026,paper,Bayesian inference with sources of uncertainty: a confidence-weighted approach to sparsity,Rafael Mouallem Rosa; Julyan Arbel; Hien Duy Nguyen,,,optimalws2026.txt
+1,2026,paper,Closed-Form Reward Centroids for Inverse Reinforcement Learning,Filippo Lazzati; Alberto Maria Metelli,,,optimalws2026.txt
+1,2026,paper,Encoding Inductive Biases in Simulation-based inference,Ben Riegler; Vincent Fortuin,,,optimalws2026.txt
+1,2026,paper,Guiding Posterior Exploration with Optimizer-Derived Geometry,Moritz Schlager; Emanuel Sommer; Thomas Möllenhoff; David Rügamer,,,optimalws2026.txt
+1,2026,paper,Implied Likelihoods in Linear Amortised Bayesian Methods,Samuel Power,,,optimalws2026.txt
+1,2026,paper,Indirect Query Bayesian Optimization with Integrated Feedback,Mengyan Zhang; Shahine Bouabid; Cheng Soon Ong; Seth Flaxman; Dino Sejdinovic,,,optimalws2026.txt
+1,2026,paper,Learning with Embedded Linear Equality Constraints via Variational Bayesian Inference,Matthew Marsh; Benoit Chachuat; Antonio Del rio chanona,,,optimalws2026.txt
+1,2026,paper,Occam’s Razor is Only as Sharp as Your ELBO,Ethan Harvey; Michael C Hughes,,,optimalws2026.txt
+1,2026,paper,Optimal information deletion and Bayes’ theorem,Hans Montcho; Håvard Rue,,,optimalws2026.txt
+1,2026,paper,Pandora’s Regret: Decision-Aligned Evaluation for Sequential Search,Gerardo Flores; Ashia C. Wilson,,,optimalws2026.txt
+1,2026,paper,Regularization Effects in Variational Training of Transformers,Yi Han; Jonathan Wenger; John Patrick Cunningham,,,optimalws2026.txt
+1,2026,paper,Rethinking Probabilistic Circuit Parameter Learning,Anji Liu; Zilei Shao; Guy Van den Broeck,,,optimalws2026.txt
+1,2026,paper,Rethinking Trust Region Bayesian Optimization in High Dimensions,Wei-Ting Tang; Joel Paulson,,,optimalws2026.txt
+1,2026,paper,Robust and Adaptive Bayesian Contextual Bandits in Heavy-Tailed and Piecewise-Stationary Environments,Gianluca Palmari; Alvaro Cartea; Fayçal Drissi; Gerardo Duran-Martin,,,optimalws2026.txt
+1,2026,paper,Robust Bayesian Experimental Design under Misspecification,Hany Abdulsamad; Sahel Iqbal; Christian A. Naesseth; Takuo Matsubara; Adrien Corenflos,,,optimalws2026.txt
+1,2026,paper,Robust Obedience in Information Design for Bayesian Congestion Games,Yuwei Hu; Bryce Ferguson,,,optimalws2026.txt
+1,2026,paper,Scalable Uncertainty Quantification for Black-Box Density-Based Clustering,Nicola Bariletto; Stephen Walker,,,optimalws2026.txt
+1,2026,paper,Teacher Forcing as Generalized Bayes: Optimization Geometry Mismatch in Switching Surrogates for Chaotic Dynamics,Andre Herz; Daniel Durstewitz; Georgia Koppe,,,optimalws2026.txt
+1,2026,paper,The Benefits of Sampling in Unregularized Variational Training of Deep Neural Networks,Juraj Marusic; Jonathan Wenger; Beau Coker; John Patrick Cunningham,,,optimalws2026.txt
+1,2026,paper,Unlocking the Secrets of Perturbation Methods for End-to-End Prediction and Optimization,Kyle Heuton; Michael C Hughes,,,optimalws2026.txt
+1,2026,paper,When Does Feel-Good Thompson Sampling Fail Under Approximate Posteriors?,Emile Timothy Anand; Sarah Liaw,,,optimalws2026.txt
+1,2026,session,Talks and panels,,,,optimalws2026.txt
+1,2026,invited,Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent,Chris Oates,Talks and panels,,optimalws2026.txt
+1,2026,invited,A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives,Clémentine Chazal,Talks and panels,,optimalws2026.txt
+1,2026,invited,Perfect Bayesian Optimization is Hard; “Good Enough” Bayesian Optimization is Easy,Geoff Pleiss,Talks and panels,,optimalws2026.txt
+1,2026,invited,Empirical PAC-Bayes Bound for Markov Chains,Pierre Alquier,Talks and panels,,optimalws2026.txt
+1,2026,session,Organizers,,,,optimalws2026.txt
+1,2026,talk,Organizing committee,Calvin Tsay (organizer); Charita Dellaporta (organizer); James Odgers (organizer); Jeremias Knoblauch (organizer); Kamelia Daudel (organizer); Matías Altamirano (organizer); Ryan-Rhys Griffiths (organizer); Sarah Filippi (organizer); Thomas Möllenhoff (organizer); Vincent Fortuin (organizer); Yann McLatchie (organizer),Organizers,,optimalws2026.txt

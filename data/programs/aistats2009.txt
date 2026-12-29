@@ -1,0 +1,101 @@
+# AISTATS 2009
+# source: https://dblp.org/db/conf/aistats/ (dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+# source: https://proceedings.mlr.press/v5/ (the contents page of the proceedings, read 2026-12-29)
+# source: https://aistats.org/aistats2009/ (the programme: sessions, invited talks, tutorials, read 2026-12-29)
+# front matter, left out: Preface
+Variational Bridge Regression | Artin Armagan {Artin Armagan Dblpiexicfc}
+Learning Low Density Separators | Shai Ben-David {Shai Ben-David Dblpbfxgdbj}; Tyler Lu {Tyler Lu Dblphhxcfic}; Dávid Pál {Dávid Pál Dblphaxfbei}; Miroslava Sotáková {Miroslava Sotáková Dblpefxeafj}
+Supervised Spectral Latent Variable Models | Liefeng Bo {Liefeng Bo Dblpbhxgiai}; Cristian Sminchisescu {Cristian Sminchisescu Dblpjgxdicg}
+Estimating Tree-Structured Covariance Matrices via Mixed-Integer Programming | Héctor Corrada Bravo {Héctor Corrada Bravo Dblpfixfaja}; Stephen J. Wright {Stephen J. Wright Dblpwxstephenjwright}; Kevin H. Eng {Kevin H. Eng Dblpbbxjdib}; Sündüz Keles {Sündüz Keles Dblpgdxghgh}; Grace Wahba {Grace Wahba Dblphcxfbae}
+A New Perspective for Information Theoretic Feature Selection | Gavin Brown {Gavin Brown Dblpjdxcafhyb}
+Structure Identification by Optimized Interventions | Alberto Giovanni Busetto {Alberto Giovanni Busetto Dblpbgxhafi}; Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}
+Online Inference of Topics with Latent Dirichlet Allocation | Kevin Robert Canini {Kevin Robert Canini Dblphjxiebb}; Lei Shi {Lei Shi Dblpcjxfgdyj}; Thomas L. Griffiths {Thomas L. Griffiths Dblpdexeehc}
+Handling Sparsity via the Horseshoe | Carlos M. Carvalho {Carlos M. Carvalho Dblpdhxejje}; Nicholas G. Polson {Nicholas G. Polson Dblpfdxjdib}; James G. Scott {James G. Scott Dblpicxjdia}
+On Partitioning Rules for Bipartite Ranking | Stéphan Clémençon {Stéphan Clémençon Dblpifxghbe}; Nicolas Vayatis {Nicolas Vayatis Dblpaaxfic}
+Gaussian Margin Machines | Koby Crammer {Koby Crammer Dblphexgjgb}; Mehryar Mohri {Mehryar Mohri Dblpadxfeei}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Matching Pursuit Kernel Fisher Discriminant Analysis | Tom Diethe {Tom Diethe Dblpddxbaji}; Zakria Hussain {Zakria Hussain Dblpegxcii}; David R. Hardoon {David R. Hardoon Dblpadxiig}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+Statistical and Computational Tradeoffs in Stochastic Composite Likelihood | Joshua V. Dillon {Joshua V. Dillon Dblphixihaa}; Guy Lebanon {Guy Lebanon Dblpdbxedbf}
+Choosing a Variable to Clamp | Frederik Eaton {Frederik Eaton Dblpffxcbja}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+The Difficulty of Training Deep Architectures and the Effect of Unsupervised Pre-Training | Dumitru Erhan {Dumitru Erhan Dblpjhxcjbe}; Pierre-Antoine Manzagol {Pierre-Antoine Manzagol Dblpaexgjeh}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Samy Bengio {Samy Bengio Dblpbxsamybengio}; Pascal Vincent {Pascal Vincent Dblpedxigb}
+Semi-Supervised Affinity Propagation with Instance-Level Constraints | Inmar E. Givoni {Inmar E. Givoni Dblpaaxfdfi}; Brendan J. Frey {Brendan J. Frey Dblpbfxbbfj}
+Multi-Manifold Semi-Supervised Learning | Andrew B. Goldberg {Andrew B. Goldberg Dblpbgxcaag}; Xiaojin Zhu {Xiaojin Zhu Dblpzxxiaojinzhu}; Aarti Singh {Aarti Singh Dblpgexfdci}; Zhiting Xu {Zhiting Xu Dblpfcxggdhyb}; Robert D. Nowak {Robert D. Nowak Dblpnxrobertdnowak}
+Residual Splash for Optimally Parallelizing Belief Propagation | Joseph Gonzalez {Joseph Gonzalez Dblpgbxicgc}; Yucheng Low {Yucheng Low Dblpbbxicgb}; Carlos Guestrin {Carlos Guestrin Dblpdixhgj}
+Sparse Probabilistic Principal Component Analysis | Yue Guan {Yue Guan Dblpfexhicayb}; Jennifer G. Dy {Jennifer G. Dy Dblpcexgaaa}
+Visualization Databases for the Analysis of Large Complex Datasets | Saptarshi Guha {Saptarshi Guha Dblpbjxjdib}; Paul Kidwell {Paul Kidwell Dblpgixgiii}; Ryan Hafen {Ryan Hafen Dblpghxbibh}; William S. Cleveland {William S. Cleveland Dblphexffdc}
+Active Learning as Non-Convex Optimization | Andrew Guillory {Andrew Guillory Dblpgexgccj}; Erick Chastain {Erick Chastain Dblpcixeahg}; Jeff A. Bilmes {Jeff A. Bilmes Dblpbxjeffabilmes}
+Distilled sensing: selective sampling for sparse signal recovery | Jarvis D. Haupt {Jarvis D. Haupt Dblphbxbjef}; Rui M. Castro {Rui M. Castro Dblpbbxcjed}; Robert D. Nowak {Robert D. Nowak Dblpnxrobertdnowak}
+Infinite Hierarchical Hidden Markov Models | Katherine A. Heller {Katherine A. Heller Dblpdcxeead}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}; Dilan Görür {Dilan Görür Dblpgxdilangorur}
+An Expectation Maximization Algorithm for Continuous Markov Decision Processes with Arbitrary Reward | Matthew Hoffman {Matthew Hoffman Dblpjcxhje}; Nando de Freitas {Nando de Freitas Dblpecxgdb}; Arnaud Doucet {Arnaud Doucet Dblpgixbgci}; Jan Peters {Jan Peters Dblppxjanpetersb}
+Maximum Entropy Density Estimation with Incomplete Presence-Only Data | Bert Huang {Bert Huang Dblpjdxbahjd}; Ansaf Salleb-Aouissi {Ansaf Salleb-Aouissi Dblpsxansafsalleb}
+Particle Belief Propagation | Alexander Ihler {Alexander Ihler Dblpdjxbdbd}; David A. McAllester {David A. McAllester Dblpmxdavidamcallester}
+Sleeping Experts and Bandits with Stochastic Action Availability and Adversarial Rewards | Varun Kanade {Varun Kanade Dblpdbxggjc}; H. Brendan McMahan {H. Brendan McMahan Dblpgexiji}; Brent Bryan {Brent Bryan Dblphcxbjdg}
+Covariance Operator Based Dimensionality Reduction with Extension to Semi-Supervised Settings | Minyoung Kim {Minyoung Kim Dblpdexfhddyb}; Vladimir Pavlovic {Vladimir Pavlovic Dblpjixcfag}
+Lanczos Approximations for the Speedup of Kernel Partial Least Squares Regression | Nicole Krämer {Nicole Krämer Dblpjfxfgge}; Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci}; Mikio L. Braun {Mikio L. Braun Dblpejxfeha}
+Convex Perturbations for Scalable Semidefinite Programming | Brian Kulis {Brian Kulis Dblpedxdhdc}; Suvrit Sra {Suvrit Sra Dblpjaxjda}; Inderjit S. Dhillon {Inderjit S. Dhillon Dblpdxinderjitsdhillon}
+Sampling Techniques for the Nystrom Method | Sanjiv Kumar {Sanjiv Kumar Dblpggxgiae}; Mehryar Mohri {Mehryar Mohri Dblpadxfeei}; Ameet Talwalkar {Ameet Talwalkar Dblpfgxffci}
+Deep Learning using Robust Interdependent Codes | Hugo Larochelle {Hugo Larochelle Dblpigxdigc}; Dumitru Erhan {Dumitru Erhan Dblpjhxcjbe}; Pascal Vincent {Pascal Vincent Dblpedxigb}
+Group Nonnegative Matrix Factorization for EEG Classification | Hyekyoung Lee {Hyekyoung Lee Dblpiaxdihd}; Seungjin Choi {Seungjin Choi Dblpfgxeigeyb}
+Kernel Learning by Unconstrained Optimization | Fuxin Li {Fuxin Li Dblpadxchid}; Yun-Shan Fu {Yun-Shan Fu Dblpdfxicgj}; Yu-Hong Dai {Yu-Hong Dai Dblpdaxcicj}; Cristian Sminchisescu {Cristian Sminchisescu Dblpjgxdicg}; Jue Wang {Jue Wang Dblpgjxdjd}
+Latent Wishart Processes for Relational Kernel Learning | Wu-Jun Li {Wu-Jun Li Dblpcgxjii}; Zhihua Zhang {Zhihua Zhang Dblpfcxfddbye}; Dit-Yan Yeung {Dit-Yan Yeung Dblpebxfggi}
+Learning Sparse Markov Network Structure via Ensemble-of-Trees Models | Yuanqing Lin {Yuanqing Lin Dblpjhxcgee}; Shenghuo Zhu {Shenghuo Zhu Dblpibxedeb}; Daniel D. Lee {Daniel D. Lee Dblpdixfjgh}; Ben Taskar {Ben Taskar Dblptxbenjamintaskar}
+Learning a Parametric Embedding by Preserving Local Structure | Laurens van der Maaten {Laurens van der Maaten Dblpfdxcgfa}
+Tractable Search for Learning Exponential Models of Rankings | Bhushan Mandhani {Bhushan Mandhani Dblpjcxbiac}; Marina Meila {Marina Meila Dblpmxmarinameila}
+Spanning Tree Approximations for Conditional Random Fields | Patrick Pletscher {Patrick Pletscher Dblphgxdaea}; Cheng Soon Ong {Cheng Soon Ong Dblpfixccid}; Joachim M. Buhmann {Joachim M. Buhmann Dblpbxjmbuhmann}
+Learning the Switching Rate by Discretising Bernoulli Sources Online | Steven de Rooij {Steven de Rooij Dblpefxcgje}; Tim van Erven {Tim van Erven Dblpicxbigi}
+Sequential Learning of Classifiers for Structured Prediction Problems | Dan Roth {Dan Roth Dblprxdanroth}; Kevin Small {Kevin Small Dblpicxgfhd}; Ivan Titov {Ivan Titov Dblpaixfdjbyb}
+Deep Boltzmann Machines | Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Geoffrey E. Hinton {Geoffrey E. Hinton Dblpbaxdcei}
+Novelty detection: Unlabeled data definitely help | Clayton Scott {Clayton Scott Dblpjgxiifj}; Gilles Blanchard {Gilles Blanchard Dblpgbxdffa}
+PAC-Bayesian Generalization Bound for Density Estimation with Application to Co-clustering | Yevgeny Seldin {Yevgeny Seldin Dblpdexdj}; Naftali Tishby {Naftali Tishby Dblpadxcbhg}
+PAC-Bayes Analysis Of Maximum Entropy Classification | John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}; David R. Hardoon {David R. Hardoon Dblpadxiig}
+Efficient graphlet kernels for large graph comparison | Nino Shervashidze {Nino Shervashidze Dblpafxhafh}; S. V. N. Vishwanathan {S. V. N. Vishwanathan Dblpvxsvnvishwanathan}; Tobias Petri {Tobias Petri Dblpfaxecae}; Kurt Mehlhorn {Kurt Mehlhorn Dblpmxkurtmehlhorn}; Karsten M. Borgwardt {Karsten M. Borgwardt Dblpbbxdhdd}
+Hash Kernels | Qinfeng Shi {Qinfeng Shi Dblpfbxfiae}; James Petterson {James Petterson Dblpgcxdga}; Gideon Dror {Gideon Dror Dblpagxgcbg}; John Langford {John Langford Dblphhxeeii}; Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Alexander L. Strehl {Alexander L. Strehl Dblpsxalexanderlstrehl}; Vishy Vishwanathan {S. V. N. Vishwanathan Dblpvxsvnvishwanathan}
+Locally Minimax Optimal Predictive Modeling with Bayesian Networks | Tomi Silander {Tomi Silander Dblpbhxebji}; Teemu Roos {Teemu Roos Dblpchxcgh}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}
+MCMC Methods for Bayesian Mixtures of Copulas | Ricardo Bezerra de Andrade e Silva {Ricardo Bezerra de Andrade e Silva Dblpajxdbed}; Robert B. Gramacy {Robert B. Gramacy Dblpehxfebc}
+Factorial Mixture of Gaussians and the Marginal Independence Model | Ricardo Bezerra de Andrade e Silva {Ricardo Bezerra de Andrade e Silva Dblpajxdbed}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+Relative Novelty Detection | Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Le Song {Le Song Dblpjexdeib}; Choon Hui Teo {Choon Hui Teo Dblpfixdeje}
+Tree Block Coordinate Descent for MAP in Graphical Models | David A. Sontag {David A. Sontag Dblpbcxghd}; Tommi S. Jaakkola {Tommi S. Jaakkola Dblpjxtommijaakkola}
+Variable Metric Stochastic Approximation Theory | Peter Sunehag {Peter Sunehag Dblpejxiaa}; Jochen Trumpf {Jochen Trumpf Dblpifxeec}; S. V. N. Vishwanathan {S. V. N. Vishwanathan Dblpvxsvnvishwanathan}; Nicol N. Schraudolph {Nicol N. Schraudolph Dblpfaxbjdi}
+Variational Learning of Inducing Variables in Sparse Gaussian Processes | Michalis K. Titsias {Michalis K. Titsias Dblpbjxfdif}
+Non-Negative Semi-Supervised Learning | Changhu Wang {Changhu Wang Dblpdaxddjd}; Shuicheng Yan {Shuicheng Yan Dblpyxshuichengyan}; Lei Zhang {Lei Zhang Dblpzxleizhang}; HongJiang Zhang {HongJiang Zhang Dblpzxhongjiangzhang}
+Markov Topic Models | Chong Wang {Chong Wang Dblpwxchongwangc}; Bo Thiesson {Bo Thiesson Dblpbgxbfbg}; Christopher Meek {Christopher Meek Dblpmxchristophermeek}; David M. Blei {David M. Blei Dblpigxbjba}
+An Information Geometry Approach for Distance Metric Learning | Shijun Wang {Shijun Wang Dblpejxbifg}; Rong Jin {Rong Jin Dblpjxrongjin}
+Large-Margin Structured Prediction via Linear Programming | Zhuoran Wang {Zhuoran Wang Dblpjixjba}; John Shawe-Taylor {John Shawe-Taylor Dblpfjxeb}
+Speed and Sparsity of Regularized Boosting | Yongxin Taylor Xi {Yongxin Taylor Xi Dblpdfxiafd}; Zhen James Xiang {Zhen James Xiang Dblpgaxiafe}; Peter J. Ramadge {Peter J. Ramadge Dblphhxdcfg}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}
+Tree-Based Inference for Dirichlet Process Mixtures | Yang Xu {Yang Xu Dblpgbxdjagycd}; Katherine A. Heller {Katherine A. Heller Dblpdcxeead}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+Dual Temporal Difference Learning | Min Yang {Min Yang Dblpacxbgea}; Yuxi Li {Yuxi Li Dblpjexdfjb}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}
+Coherence Functions for Multicategory Margin-based Classification Methods | Zhihua Zhang {Zhihua Zhang Dblpfcxfddbye}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}; Wu-Jun Li {Wu-Jun Li Dblpcgxjii}; Dit-Yan Yeung {Dit-Yan Yeung Dblpebxfggi}
+Latent Variable Models for Dimensionality Reduction | Zhihua Zhang {Zhihua Zhang Dblpfcxfddbye}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+Reversible Jump MCMC for Non-Negative Matrix Factorization | Mingjun Zhong {Mingjun Zhong Dblpddxehjf}; Mark A. Girolami {Mark A. Girolami Dblpgxmarkagirolami}
+@session Probability Models | Neil D. Lawrence {Neil D. Lawrence Dblplxneildlawrence}
+Relational Topic Models for Document Networks | Jonathan Chang {Jonathan Chang Dblpfixeehfyc}; David M. Blei {David M. Blei Dblpigxbjba}
+Probabilistic Models for Incomplete Multi-dimensional Arrays | Wei Chu {Wei Chu Dblpffxfffj}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}
+Exploiting Probabilistic Independence for Permutations | Jonathan Huang {Jonathan Huang Dblpffxcecb}; Carlos Guestrin {Carlos Guestrin Dblpdixhgj}; Xiaoye Jiang {Xiaoye Jiang Dblpcdxbghi}; Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}
+@session Planning and Control | Carlos Guestrin {Carlos Guestrin Dblpdixhgj}
+Data Biased Robust Counter Strategies | Michael Johanson {Michael Johanson Dblpdajxgagb}; Michael H. Bowling {Michael H. Bowling Dblphbxfbgb}
+Learning Exercise Policies for American Options | Yuxi Li {Yuxi Li Dblpjexdfjb}; Csaba Szepesvári {Csaba Szepesvári Dblpgcxfgh}; Dale Schuurmans {Dale Schuurmans Dblpjgxggga}
+Inverse Optimal Heuristic Control for Imitation Learning | Nathan D. Ratliff {Nathan D. Ratliff Dblpedxchae}; Brian D. Ziebart {Brian D. Ziebart Dblpdjxbaeib}; Kevin M. Peterson {Kevin M. Peterson Dblpdexhhej}; J. Andrew Bagnell {Drew Bagnell Dblpgfxcacb}; Martial Hebert {Martial Hebert Dblphxmartialhebert}; Anind K. Dey {Anind K. Dey Dblpaexegfc}; Siddhartha S. Srinivasa {Siddhartha S. Srinivasa Dblpigxgcg}
+@session Inference and Structure Learning | Mark A. Girolami {Mark A. Girolami Dblpgxmarkagirolami}
+Learning Thin Junction Trees via Graph Cuts | Dafna Shahaf {Dafna Shahaf Dblpacxcghc}; Carlos Guestrin {Carlos Guestrin Dblpdixhgj}
+Exact and Approximate Sampling by Systematic Stochastic Search | Vikash Mansinghka {Vikash Mansinghka Dblpcdxbhdb}; Daniel M. Roy {Daniel M. Roy Dblpaexcagi}; Eric Jonas {Eric Jonas Dblpjjxjdia}; Joshua B. Tenenbaum {Joshua B. Tenenbaum Dblptxjoshuabtenenbaum}
+Tractable Bayesian Inference of Time-Series Dependence Structure | Michael Siracusa {Michael Siracusa Dblpdfxbbh}; John W. Fisher III {John W. Fisher III Dblpcdxjfe}
+@session Latent Force | David M. Blei {David M. Blei Dblpigxbjba}
+Latent Force Models | Mauricio A. Álvarez {Mauricio A. Álvarez Dblpaaxjida}; David Luengo {David Luengo Dblphgxcdga}; Neil D. Lawrence {Neil D. Lawrence Dblplxneildlawrence}
+@session Learning Theory | Koby Crammer {Koby Crammer Dblphexgjgb}
+Estimation Consistency of the Group Lasso and its Applications | Han Liu {Han Liu Dblpdfxcijjyb}; Jian Zhang {Jian Zhang Dblpahxdbeyd}
+Chromatic PAC-Bayes Bounds for Non-IID Data | Liva Ralaivola {Liva Ralaivola Dblpifxebfh}; Marie Szafranski {Marie Szafranski Dblpahxddcc}; Guillaume Stempfel {Guillaume Stempfel Dblpejxcgd}
+@session Clustering and Co-Training | Marina Meila {Marina Meila Dblpmxmarinameila}
+Clusterability: A Theoretical Study | Margareta Ackerman {Margareta Ackerman Dblpibxije}; Shai Ben-David {Shai Ben-David Dblpbfxgdbj}
+Tighter and Convex Maximum Margin Clustering | Yufeng Li {Yufeng Li Dblphcxbaccyi}; Ivor W. Tsang {Ivor W. Tsang Dblpdfxfihd}; James Tin-Yau Kwok {James Tin-Yau Kwok Dblpkxjamestinyaukwok}; Zhi-Hua Zhou {Zhi-Hua Zhou Dblpzxzhihuazhou}
+Active Sensing | Shipeng Yu {Shipeng Yu Dblpyxshipengyu}; Balaji Krishnapuram {Balaji Krishnapuram Dblpgjxeeab}; Rómer Rosales {Rómer Rosales Dblphfxecgb}; R. Bharat Rao {Bharat Rao Dblpdhxfddh}
+@session Non Parametric Bayes | Ricardo Silva {Ricardo Bezerra de Andrade e Silva Dblpajxdbed}
+Variational Inference for the Indian Buffet Process | Finale Doshi {Finale Doshi-Velez Dblpgexhafg}; Kurt Miller {Kurt Miller Dblpegxjdib}; Jurgen Van Gael {Jurgen Van Gael Dblpjbxghif}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+The Block Diagonal Infinite Hidden Markov Model | Thomas S. Stepleton {Thomas S. Stepleton Dblpicxgchb}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}; Geoffrey J. Gordon {Geoffrey J. Gordon Dblpebxeih}; Tai Sing Lee {Tai Sing Lee Dblpcbxebaf}
+A Hierarchical Nonparametric Bayesian Approach to Statistical Language Model Domain Adaptation | Frank D. Wood {Frank D. Wood Dblpeexehfa}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}
+@session Optimization |
+Optimizing Costly Functions with Simple Constraints: A Limited-Memory Projected Quasi-Newton Algorithm | Mark Schmidt {Mark Schmidt Dblpdfxcgdi}; Ewout van den Berg {Ewout van den Berg Dblpfhxbagd}; Michael P. Friedlander {Michael P. Friedlander Dblpfbxfjda}; Kevin P. Murphy {Kevin Murphy Dblpcgxcfjj}
+@session Network Inference | Alexander Ihler {Alexander Ihler Dblpdjxbdbd}
+Network Completion and Survey Sampling | Steve Hanneke {Steve Hanneke Dblpeaxbfe}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+A kernel method for unsupervised structured network inference | Christoph Lippert {Christoph Lippert Dblpefxhjha}; Oliver Stegle {Oliver Stegle Dblpdixegg}; Zoubin Ghahramani {Zoubin Ghahramani Dblpgxzoubinghahramani}; Karsten M. Borgwardt {Karsten M. Borgwardt Dblpbbxdhdd}
+@session Invited Talks |
+@invited Data Visualization: Retaining the Information in Data | William S. Cleveland {William S. Cleveland Dblphexffdc}
+@invited Words to Look at, Words to Listen to (banquet talk) | Mark H. Hansen {Mark H. Hansen Dblphxmarkhhansen}

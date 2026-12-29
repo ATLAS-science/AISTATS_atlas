@@ -1,0 +1,37 @@
+# OPTIMAL 2026, held with AISTATS 2026
+# source: https://optimal-workshop26.github.io/ (read 2026-12-29)
+Towards E-Value Based Stopping Rules for Bayesian Deep Ensembles | Emanuel Sommer {Emanuel Sommer Dblpdghxhdcb}; Rickmer Schulte {Rickmer Schulte Dblpddhxjgjf}; Sarah Deubner {Sarah Deubner Dblpedfxhaeh}; Julius Kobialka {Julius Kobialka Dblpdhcxeffi}; David Rügamer {David Rügamer Dblpccaxffga}
+A Distributional Optimisation Perspective on Ensemble Methods | Yan Lin; Congye Wang {Congye Wang Dblpdgjxibia}; Zheyang Shen {Zheyang Shen Dblpccixjcdd}; Matthew A Fisher {Matthew A Fisher Dblpebdxiife}; Chris J. Oates {Chris J. Oates Dblpbbixgahg}
+Sequential Updating of Predictively Oriented Posteriors | Zheyang Shen {Zheyang Shen Dblpccixjcdd}; Gerardo Duran-Martin {Gerardo Duran-Martin Dblpdaixbcge}; Chris J. Oates {Chris J. Oates Dblpbbixgahg}
+Even More Guarantees for Variational Inference in the Presence of Symmetries | Lena Zellinger {Lena Zellinger Dblpdeixjdie}; Antonio Vergari {Antonio Vergari Dblpbghxdcbe}
+A Predictive View on Streaming Hidden Markov Models | Gerardo Duran-Martin {Gerardo Duran-Martin Dblpdaixbcge}
+Addressing Stochastic Rising Bandits with Thompson Sampling | Marco Fiandri {Marco Fiandri Dblpdiixdhhi}; Francesco Trovò {Francesco Trovò Dblpgjxbbeih}; Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}
+Axiomatizing Tempered Bayesian Updating via Local Likelihood Transformations | Yutong Zhang {Yutong Zhang Dblpbgixaggf}; Yaoran Yang {Yaoran Yang Dblpedhxhaea}
+Bayesian inference with sources of uncertainty: a confidence-weighted approach to sparsity | Rafael Mouallem Rosa; Julyan Arbel {Julyan Arbel Dblpbhcxibji}; Hien Duy Nguyen {Hien Duy Nguyen Dblpbbhxeffc}
+Closed-Form Reward Centroids for Inverse Reinforcement Learning | Filippo Lazzati {Filippo Lazzati Dblpdefxihad}; Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}
+Encoding Inductive Biases in Simulation-based inference | Ben Riegler {Ben Riegler Dblpeddxcjjh}; Vincent Fortuin {Vincent Fortuin Dblpcbixheij}
+Guiding Posterior Exploration with Optimizer-Derived Geometry | Moritz Schlager {Moritz Schlager Dblpeafxgach}; Emanuel Sommer {Emanuel Sommer Dblpdghxhdcb}; Thomas Möllenhoff {Thomas Möllenhoff Dblpbddxcgbd}; David Rügamer {David Rügamer Dblpccaxffga}
+Implied Likelihoods in Linear Amortised Bayesian Methods | Samuel Power {Samuel Power Dblpdgexchdf}
+Indirect Query Bayesian Optimization with Integrated Feedback | Mengyan Zhang {Mengyan Zhang Dblpchhxbfagyb}; Shahine Bouabid {Shahine Bouabid Dblpcgaxaiff}; Cheng Soon Ong {Cheng Soon Ong Dblpfixccid}; Seth Flaxman {Seth Flaxman Dblpghxhiib}; Dino Sejdinovic {Dino Sejdinovic Dblpdbxbhid}
+Learning with Embedded Linear Equality Constraints via Variational Bayesian Inference | Matthew Marsh {Matthew Marsh Dblpafxcgchyb}; Benoit Chachuat {Benoit Chachuat Dblpidxiccb}; Antonio Del rio chanona {Antonio Del rio chanona Dblpbibxagdf}
+Occam’s Razor is Only as Sharp as Your ELBO | Ethan Harvey {Ethan Harvey Dblpdcjxcagf}; Michael C Hughes {Michael C Hughes Dblpbbhxibig}
+Optimal information deletion and Bayes’ theorem | Hans Montcho {Hans Montcho Dblpedbxcfgb}; Håvard Rue {Håvard Rue Dblphdxfjdd}
+Pandora’s Regret: Decision-Aligned Evaluation for Sequential Search | Gerardo Flores {Gerardo Flores Dblpcbdxibaa}; Ashia C. Wilson {Ashia C. Wilson Dblpcfaxjbfd}
+Regularization Effects in Variational Training of Transformers | Yi Han {Yi Han Dblpchxedja}; Jonathan Wenger {Jonathan Wenger Dblpcecxjagd}; John Patrick Cunningham {John Patrick Cunningham Dblpfbxeahh}
+Rethinking Probabilistic Circuit Parameter Learning | Anji Liu {Anji Liu Dblpcchxigcc}; Zilei Shao {Zilei Shao Dblpdiaxgdaa}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}
+Rethinking Trust Region Bayesian Optimization in High Dimensions | Wei-Ting Tang {Wei-Ting Tang Dblpcigxbijc}; Joel Paulson {Joel Paulson Dblpbfixfaab}
+Robust and Adaptive Bayesian Contextual Bandits in Heavy-Tailed and Piecewise-Stationary Environments | Gianluca Palmari {Gianluca Palmari Dblpeeexijhb}; Alvaro Cartea {Alvaro Cartea Dblpbfhxdhdc}; Fayçal Drissi {Fayçal Drissi Dblpdcdxdjga}; Gerardo Duran-Martin {Gerardo Duran-Martin Dblpdaixbcge}
+Robust Bayesian Experimental Design under Misspecification | Hany Abdulsamad {Hany Abdulsamad Dblpbhdxgcej}; Sahel Iqbal {Sahel Iqbal Dblpdgfxhhfa}; Christian A. Naesseth {Christian A. Naesseth Dblpbegxajac}; Takuo Matsubara {Takuo Matsubara Dblpccaxfgbd}; Adrien Corenflos {Adrien Corenflos Dblpciexiedi}
+Robust Obedience in Information Design for Bayesian Congestion Games | Yuwei Hu {Yuwei Hu Dblpbcaxbbbe}; Bryce Ferguson {Bryce Ferguson Dblpcefxgdcd}
+Scalable Uncertainty Quantification for Black-Box Density-Based Clustering | Nicola Bariletto {Nicola Bariletto Dblpdfhxeaic}; Stephen Walker {Stephen Walker Dblpjjxfeaj}
+Teacher Forcing as Generalized Bayes: Optimization Geometry Mismatch in Switching Surrogates for Chaotic Dynamics | Andre Herz {Andre Herz Dblpedgxaahg}; Daniel Durstewitz {Daniel Durstewitz Dblpjixcbca}; Georgia Koppe {Georgia Koppe Dblpbfcxccha}
+The Benefits of Sampling in Unregularized Variational Training of Deep Neural Networks | Juraj Marusic {Juraj Marusic Dblpeabxafce}; Jonathan Wenger {Jonathan Wenger Dblpcecxjagd}; Beau Coker {Beau Coker Dblpcbixgheg}; John Patrick Cunningham {John Patrick Cunningham Dblpfbxeahh}
+Unlocking the Secrets of Perturbation Methods for End-to-End Prediction and Optimization | Kyle Heuton {Kyle Heuton Dblpbicxichj}; Michael C Hughes {Michael C Hughes Dblpbbhxibig}
+When Does Feel-Good Thompson Sampling Fail Under Approximate Posteriors? | Emile Timothy Anand {Emile Timothy Anand Dblpddexfdei}; Sarah Liaw {Sarah Liaw Dblpeacxccec}
+@session Talks and panels |
+@invited Detecting Model Misspecification in Bayesian Inverse Problems via Variational Gradient Descent | Chris Oates {Chris Oates Dblpcexjgef}
+@invited A Computable Measure of Suboptimality for Entropy-Regularised Variational Objectives | Clémentine Chazal {Clémentine Chazal Dblpdigxceii}
+@invited Perfect Bayesian Optimization is Hard; “Good Enough” Bayesian Optimization is Easy | Geoff Pleiss {Geoff Pleiss Dblpbjjxbgjd}
+@invited Empirical PAC-Bayes Bound for Markov Chains | Pierre Alquier {Pierre Alquier Dblpbfxiecb}
+@session Organizers |
+@talk Organizing committee | Calvin Tsay {Calvin Tsay Dblpcaexahhh} [organizer]; Charita Dellaporta {Charita Dellaporta Dblpdbexfjgh} [organizer]; James Odgers {James Odgers Dblpdgcxfjad} [organizer]; Jeremias Knoblauch {Jeremias Knoblauch Dblpccaxfegc} [organizer]; Kamelia Daudel {Kamelia Daudel Dblpcihxejih} [organizer]; Matías Altamirano {Matías Altamirano Dblpciaxfiif} [organizer]; Ryan-Rhys Griffiths {Ryan-Rhys Griffiths Dblpcebxhaah} [organizer]; Sarah Filippi {Sarah Filippi Dblpbfxhbc} [organizer]; Thomas Möllenhoff {Thomas Möllenhoff Dblpbddxcgbd} [organizer]; Vincent Fortuin {Vincent Fortuin Dblpcbixheij} [organizer]; Yann McLatchie {Yann McLatchie Dblpdehxcfai} [organizer]

@@ -1,0 +1,6 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+aled	ALED	Workshop on Active Learning and Experimental Design	how a computer chooses by itself which example to ask about next, so that it learns from few answers
+optimalws	OPTIMAL	Workshop on Optimisation and Post-Bayesian Inference in Machine Learning	how to say how sure a computer is of what it learned, when the usual rule of Bayes is too slow or does not fit
+causcale	Causality & AI Scaling	Workshop on Causality in the Age of AI Scaling	how to tell a cause from a mere coincidence, now that the models of artificial intelligence grow very large
+calibrationws	Trustworthy Predictions	Workshop on Towards Trustworthy Predictions: Theory and Applications of Calibration for Modern AI	predictions one can trust: when a computer says "70 % sure", it should be right in 7 cases of 10

@@ -1,0 +1,62 @@
+# AISTATS 2001
+# source: https://dblp.org/db/conf/aistats/ (dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+# source: https://proceedings.mlr.press/r3/ (the contents page of the proceedings, read 2026-12-29)
+# source: https://aistats.org/aistats2001/ (the programme: sessions, invited talks, tutorials, read 2026-12-29)
+# GAP: no session chairs.
+Models for Conditional Probability Tables in Educational Assessment | Russell G. Almond {Russell G. Almond Dblpdfxddba}; Lou DiBello {Lou DiBello Dblpbgcxbihd}; Frank Jenkins {Frank Jenkins Dblpfcxjidi}; Deniz Senturk {Deniz Senturk Dblpffxjfgj}; Robert J. Mislevy {Robert J. Mislevy Dblpdcxchjh}; Linda S. Steinberg {Linda S. Steinberg Dblpfdxgghg}; Duanli Yan {Duanli Yan Dblpbcxdbfd}
+Learning in high dimensions: modular mixture models | Hagai Attias {Hagai Attias Dblpaxhtattias}
+Learning Bayesian networks with mixed variables | Susanne Bottcher {Susanne Bottcher Dblpbgcxbihi}
+Information-Theoretic Advisors in Invisible Chess | Ariel E. Bud {Ariel E. Bud Dblpjcxedhg}; David W. Albrecht {David W. Albrecht Dblphgxfdaj}; Ann E. Nicholson {Ann E. Nicholson Dblpnxannenicholson}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}
+A Non-Parametric EM-Style Algorithm for Imputing Missing Values | Rich Caruana {Rich Caruana Dblpcxrichcaruana}
+Bagging and the Bayesian Bootstrap | Merlise A. Clyde {Merlise A. Clyde Dblpfjxdhfa}; Herbert K. H. Lee {Herbert K. H. Lee Dblpbbxegji}
+On searching for optimal classifiers among Bayesian networks | Robert G. Cowell {Robert G. Cowell Dblpegxcijd}
+Statistical Aspects of Stochastic Logic Programs | James Cussens {James Cussens Dblpjhxbeea}
+Some variations on variation independence.. | A. Philip Dawid {A. Philip Dawid Dblpgfxffie}
+Monte-Carlo Algorithms for the Improvement of Finite-State Stochastic Controllers: Application to Bayes-Adaptive Markov Decision Processes | Michael O. Duff {Michael O. Duff Dblpcdxdhad}
+Why averaging classifiers can protect against overfitting | Yoav Freund {Yoav Freund Dblpfxyoavfreund}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Robert E. Schapire {Robert E. Schapire Dblpsxroberteschapire}
+Dual perturb and combine algorithm | Pierre Geurts {Pierre Geurts Dblpgjxebec}
+Discriminant Analysis on Dissimilarity Data : a New Fast Gaussian like Algorithm | Anne Guérin-Dugué {Anne Guérin-Dugué Dblpdaxccie}; Gilles Celeux {Gilles Celeux Dblpegxfcgd}
+Profile Likelihood in Directed Graphical Models from BUGS Output | Malene Højbjerre {Malene Højbjerre Dblpacxjaf}
+Learning mixtures of smooth, nonuniform deformation models for probabilistic image matching | Nebojsa Jojic {Nebojsa Jojic Dblpcaxbjee}; Patrice Y. Simard {Patrice Y. Simard Dblpsxpysimard}; Brendan J. Frey {Brendan J. Frey Dblpbfxbbfj}; David Heckerman {David Heckerman Dblphxdavidheckerman}
+Predicting with Variables Constructed from Temporal Sequences | Mehmet Kayaalp {Mehmet Kayaalp Dblpbbxdcjbyc}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}; Gilles Clermont {Gilles Clermont Dblpjjxfbhe}
+Another look at sensitivity of Bayesian networks to imprecise probabilities | Oscar Kipersztok {Oscar Kipersztok Dblpdhxccfi}; Haiqin Wang {Haiqin Wang Dblpggxdfgf}
+Comparing Prequential Model Selection Criteria in Supervised Learning of Mixture Models | Petri Kontkanen {Petri Kontkanen Dblpkxpetrikontkanen}; Petri Myllymäki {Petri Myllymäki Dblpmxpmyllymaki}; Henry Tirri {Henry Tirri Dblptxhenrytirri}
+Bayesian Support Vector Regression | Martin H. C. Law {Martin H. C. Law Dblpgixcefa}; James Tin-Yau Kwok {James Tin-Yau Kwok Dblpkxjamestinyaukwok}
+Variational Learning for Multi-Layer Networks of Linear Threshold Units | Neil D. Lawrence {Neil D. Lawrence Dblplxneildlawrence}
+Message Length as an Effective Ockham's Razor in Decision Tree Induction | Scott Needham {Scott Needham Dblpbcaxgfbe}; David L. Dowe {David L. Dowe Dblpdxdldowe}
+Using Unsupervised Learning to Guide Resampling in Imbalanced Data Sets | Adam Nickerson {Adam Nickerson Dblpbgcxbiic}; Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}; Evangelos E. Milios {Evangelos E. Milios Dblpmxevangelosemilios}
+Geographical clustering of cancer incidence by means of Bayesian networks and conditional Gaussian networks | José M. Peña {José M. Peña Dblpedxdici}; I. Izarzugaza {I. Izarzugaza Dblpbgcxbihg}; José Antonio Lozano {José Antonio Lozano Dblplxjoseantoniolozano}; E. Aldasoro {E. Aldasoro Dblpbgcxbihj}; Pedro Larrañaga {Pedro Larrañaga Dblpaexfifc}
+Stochastic System Monitoring and Control | Gregory M. Provan {Gregory M. Provan Dblpibxcije}
+On Parameter Priors for Discrete DAG Models | Dmitry Rusakov {Dmitry Rusakov Dblpdbxfeif}; Dan Geiger {Dan Geiger Dblpdixbcje}
+Piecewise Linear Instrumental Variable Estimation of Causal Influence | Richard Scheines {Richard Scheines Dblpeexgeje}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}; Changwon Yoo {Changwon Yoo Dblpaixfchi}; Tianjiao Chu {Tianjiao Chu Dblphdxfhcc}
+The Efficient Propagation of Arbitrary Subsets of Beliefs in Discrete-Valued Bayesian Networks | Duncan Smith {Duncan Smith Dblpgixejbj}
+Dynamic Positional Trees for Structural Image Analysis | Amos J. Storkey {Amos J. Storkey Dblpbdxeeeg}; Christopher K. I. Williams {Christopher K. I. Williams Dblpwxchristopherkiwilliams}
+Temporal Matching under Uncertainty | Ahmed Y. Tawfik {Ahmed Y. Tawfik Dblpcgxcici}; Greg Scott {Greg Scott Dblpfexcjia}
+@session Clustering |
+Are they really neighbors? A statistical analysis of the SOM algorithm output | Eric de Bodt {Eric de Bodt Dblpjaxgdec}; Marie Cottrell {Marie Cottrell Dblphgxfccb}; Michel Verleysen {Michel Verleysen Dblpvxmichelverleysen}
+The Learning Curve Method Applied to Clustering | Christopher Meek {Christopher Meek Dblpmxchristophermeek}; Bo Thiesson {Bo Thiesson Dblpbgxbfbg}; David Heckerman {David Heckerman Dblphxdavidheckerman}
+A Random Walks View of Spectral Segmentation | Marina Meila {Marina Meila Dblpmxmarinameila}; Jianbo Shi {Jianbo Shi Dblphbxdihj}
+@session Speech/language |
+Handling Missing and Unreliable Information in Speech Recognition | Phil D. Green {Phil D. Green Dblphjxjcdc}; Jon Barker {Jon Barker Dblpfaxccbc}; Martin Cooke {Martin Cooke Dblpddxfbfb}; Ljubomir Josifovski {Ljubomir Josifovski Dblpghxhbfb}
+On the effectiveness of the skew divergence for statistical language analysis | Lillian Lee {Lillian Lee Dblplxlillianlee}
+@session Graphical Model search |
+A Simulation Study of Three Related Causal Data Mining Algorithms | Subramani Mani {Subramani Mani Dblpbcxdbcf}; Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}
+Finding a path is harder than finding a tree | Christopher Meek {Christopher Meek Dblpmxchristophermeek}
+An Anytime Algorithm for Causal Inference | Peter Spirtes {Peter Spirtes Dblpihxdffa}
+@session Boosting |
+Is regularization unnecessary for boosting? | Wenxin Jiang {Wenxin Jiang Dblphbxceacyd}
+Online Bagging and Boosting | Nikunj C. Oza {Nikunj C. Oza Dblpcixbeed}; Stuart Russell {Stuart Russell Dblprxsjrussell}
+@session Kernel methods |
+An improved training algorithm for kernel Fisher discriminants | Sebastian Mika {Sebastian Mika Dblpeaxegbd}; Alexander J. Smola {Alexander J. Smola Dblpsxalexanderjsmola}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+A Kernel Approach for Vector Quantization with Guaranteed Distortion Bounds | Michael E. Tipping {Michael E. Tipping Dblptxmichaeletipping}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}
+@session Dynamic Bayesian networks |
+Products of Hidden Markov Models | Andrew D. Brown {Andrew D. Brown Dblpeexfjia}; Geoffrey E. Hinton {Geoffrey E. Hinton Dblpbaxdcei}
+Solving Hidden-Mode Markov Decision Problems | Samuel Ping-Man Choi {Samuel Ping-Man Choi Dblpgbxgaga}; Nevin Lianwen Zhang {Nevin Lianwen Zhang Dblpzxnevinlianwenzhang}; Dit-Yan Yeung {Dit-Yan Yeung Dblpebxfggi}
+Can the Computer Learn to Play Music Expressively? | Christopher Raphael {Christopher Raphael Dblpgbxfbgc}
+@session Multiple Models |
+Managing Multiple Models | Hugh A. Chipman {Hugh A. Chipman Dblphexgef}; Edward I. George {Edward I. George Dblphaxfddj}; Robert E. McCulloch {Robert E. McCulloch Dblpefxgheh}
+Hyperparameters for Soft Bayesian Model Selection | Adrian Corduneanu {Adrian Corduneanu Dblpeexciej}; Christopher M. Bishop {Christopher M. Bishop Dblpbxchristophermbishop}
+@session Tutorials |
+@talk Graphical Models for Mixed Data: An Introduction to the Theory and Practice | David Edwards {David Edwards Dblpagxeib}
+@talk Predicting More, Assuming Less: New Methodologies in Statistical Inference | Yoav Freund {Yoav Freund Dblpfxyoavfreund}
+@talk Error Correcting Codes and Belief Propagation | David J. C. MacKay {David J. C. MacKay Dblpjgxdhja}

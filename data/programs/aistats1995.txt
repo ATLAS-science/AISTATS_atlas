@@ -1,0 +1,75 @@
+# AISTATS 1995
+# source: https://dblp.org/db/conf/aistats/ (dblp XML dump https://dblp.org/xml/, read 2026-12-29)
+# source: https://proceedings.mlr.press/r0/ (the contents page of the proceedings, read 2026-12-29)
+# source: https://aistats.org/aistats1995/ (the programme: sessions, invited talks, tutorials, read 2026-12-29)
+# 31 works that dblp lacks: data/sources/extra.tsv
+# GAP: no sessions (the web site has no programme with the names of the sessions).
+# GAP: no session chairs.
+A Comparative Evaluation of Sequential Feature Selection Algorithms | David W. Aha {David W. Aha Dblpcfxffh}; Richard L. Bankert {Richard L. Bankert Dblpaexbjgh}
+Learning Multiple Relational Rule-based Models | Kamal M. Ali {Kamal M. Ali Dblpifxfade}; Clifford Brunk {Clifford Brunk Dblpcfxefaa}; Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+Hypergraph Grammars for Knowledge Based Model Construction | Russell G. Almond {Russell G. Almond Dblpdfxddba}
+Missing Data Models as Meta-Data | Russell G. Almond {Russell G. Almond Dblpdfxddba}; James Schimert {James Schimert Dblphdxefej}
+Tools for Empirically Analyzing AI Programs | Scott D. Anderson {Scott D. Anderson Dblpfixdadb}; David M. Hart {David M. Hart Dblpcjxgicb}; David L. Westbrook {David L. Westbrook Dblphdxejia}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Adam Carlson {Adam Carlson Dblpibxeeic}
+Picking the Best Expert from a Sequence | Ruth Bergman {Ruth Bergman Dblpbhxcjij}; Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}
+Ploxoma: Testbed for Uncertain Inference | Hannah Blau {Hannah Blau Dblpihxdedj}
+Decision-Theoretic Case-Based Reasoning | John S. Breese {John S. Breese Dblpddxbijh}; David Heckerman {David Heckerman Dblphxdavidheckerman}
+Discovering Morphemic Suffixes A Case Study In MDL Induction | Michael R. Brent {Michael R. Brent Dblpjcxgdfc}; Sreerama K. Murthy {Sreerama K. Murthy Dblpbdxccgb}; Andrew Lundberg
+Software for Data Analysis with Graphical Models | Wray L. Buntine {Wray L. Buntine Dblphcxdiif}; Howard Scott Roy {Howard Scott Roy Dblpdchxhhaj}
+Comparing the Prediction Accuracy of Statistical Models and Artificial Neural Networks in Breast Cancer | Harry B. Burke {Harry B. Burke Dblpgdxfihd}; David B. Rosen {David B. Rosen Dblphfxeaec}; Philip H. Goodman {Philip H. Goodman Dblpeixbaah}
+Tailoring Rulesets to Misclassification Costs | Jason Catlett {Jason Catlett Dblpfgxcgha}
+Predicting Stock Returns with Genetic Programming: Do the Short-Term Nonlinear Regularities Exist? | Shu-Heng Chen {Shu-Heng Chen Dblpihxbgeh}; Chia-Hsuan Yeh {Chia-Hsuan Yeh Dblphjxeiib}
+Analysis and Application of the Generalized Mean-Shift Process | Yizong Cheng {Yizong Cheng Dblpafxfbhi}
+Learning Bayesian Networks: Search Methods and Experimental Results | David Maxwell Chickering {David Maxwell Chickering Dblpcxdavidmaxwellchickering}; Dan Geiger {Dan Geiger Dblpdixbcje}; David Heckerman {David Heckerman Dblphxdavidheckerman}
+Two Algorithms for Inducing Structural Equation Models from Data | Paul R. Cohen {Paul R. Cohen Dblpfjxiea}; Dawn E. Gregory {Dawn E. Gregory Dblpcdxdiea}; Lisa Ballesteros {Lisa Ballesteros Dblpggxeehd}; Robert St. Amant {Robert St. Amant Dblpihxcdgg}
+Causal Discovery from Data in the Presence of Selection Bias | Gregory F. Cooper {Gregory F. Cooper Dblpjgxchag}
+Using Causal Knowledge to Learn More Useful Decision Rules From Data | Louis Anthony Cox Jr. {Louis Anthony Cox Jr. Dblpffxefgd}
+Truncated Gaussians as Tolerance Sets | Fabio Cozman {Fabio Cozman Dblpgxfabiogagliardicozman}; Eric Krotkov {Eric Krotkov Dblpbaxchhc}
+Textual Data Mining | Sally Jo Cunningham {Sally Jo Cunningham Dblpcxsjcunningham}
+Learning in Hybrid Noise Environments Using Statistical Queries | Scott E. Decatur {Scott E. Decatur Dblpdcxcdce}
+Non-Linear Dimensionality Reduction: A Comparative Performance Analysis | Olivier Y. de Vel {Olivier Y. de Vel Dblpagxdbgc}; Sofianto Li {Sofianto Li Dblpbgcxejib}; Danny Coomans {Danny Coomans Dblpiixcgfb}
+Two Applications of Statistical Modelling to Natural Language Processing | William DuMouchel {William DuMouchel Dblpebxcdfj}; Carol Friedman {Carol Friedman Dblpgixgagb}; George Hripcsak {George Hripcsak Dblpgcxgach}; Stephen B. Johnson {Stephen B. Johnson Dblpeixfecf}; Paul D. Clayton {Paul D. Clayton Dblpbcgxcbgh}
+Heuristic Search for Model Structure | John F. Elder IV {John F. Elder IV Dblpddxdfdj}
+A Further Comparison of Simplification Methods for Decision-Tree Induction | Donato Malerba {Donato Malerba Dblpmxdonatomalerba}; Floriana Esposito {Floriana Esposito Dblpgixgjgb}; Giovanni Semeraro {Giovanni Semeraro Dblpebxeeg}
+Which method learns most from the data? Methodological Issues in the Analysis of Comparative Studies | A. J. Feelders {A. J. Feelders Dblpcdxddbj}; W. J. H. Verkooijen {W. J. H. Verkooijen Dblpbgcxejig}
+Classifying New Words for Robust Parsing | Alexander Franz {Alexander Franz Dblpiexedji}
+Learning Possibilistic Networks from Data | Jörg Gebhardt {Jörg Gebhardt Dblpifxghaj}; Rudolf Kruse {Rudolf Kruse Dblpkxrudolfkruse}
+Abductive Reasoning in Bayesian Belief Networks Using a Genetic Algorithm | Edzard S. Gelsema {Edzard S. Gelsema Dblphjxfbci}
+Omega-Stat: An Environment for Implementing Intelligent Modeling Strategies | E. James Harner {E. James Harner Dblpgaxejdf}; Hanga C. Galfalvy {Hanga C. Galfalvy Dblpaixfbad}
+A Decision-Based View of Causality | David Heckerman {David Heckerman Dblphxdavidheckerman}; Ross Schachter {Ross Schachter Dblpjcxffbh}
+Detecting Imperfect Patterns in Event Streams Using Local Search | Adele E. Howe {Adele E. Howe Dblphxadeleehowe}
+Solving Influence Diagrams Using Gibbs Sampling | Ali Jenzarli {Ali Jenzarli Dblpeaxiii}
+Robust Linear Discriminant Trees | George H. John {George H. John Dblpicxgiae}
+Viewpoint-Based Measurement of Semantic Similarity between Words | Kaname Kasahara {Kaname Kasahara Dblpicxbaei}; Kazumitsu Matsuzawa {Kazumitsu Matsuzawa Dblpfjxeecj}; Tsutomu Ishikawa {Tsutomu Ishikawa Dblpfjxgfga}; Tsukasa Kawaoka {Tsukasa Kawaoka Dblpbixdfi}
+Hierarchical Clustering of Composite Objects with a Variable Number of Components | Alain Ketterlin {Alain Ketterlin Dblpeexgjhc}; Pierre Gançarski {Pierre Gançarski Dblpgxpgancarski}; Jerzy J. Korczak {Jerzy J. Korczak Dblpcjxbgai}
+Structure Learning of Bayesian Networks by Hybrid Genetic Algorithms | Pedro Larrañaga {Pedro Larrañaga Dblpaexfifc}; Roberto H. Murga {Roberto H. Murga Dblpdfxbijd}; Mikel Poza {Mikel Poza Dblpedxidb}; Cindy M. H. Kuijpers {Cindy M. H. Kuijpers Dblpcixbehj}
+On Graphical Models for Dynamic Systems | Alberto Lekuona {Alberto Lekuona Dblpfgxbihh}; Beatriz Lacruz {Beatriz Lacruz Dblpchxeigh}; Pilar Lasala {Pilar Lasala Dblpbhxecaa}
+Propagation of Gaussian belief functions | Liping Liu {Liping Liu Dblpehxfgbf}
+Tree Structured Interpretable Regression | David Lubinsky {David Lubinsky Dblpicxbdci}
+On Test Selection Strategies for Belief Networks | David Madigan {David Madigan Dblpccxbijb}; Russell G. Almond {Russell G. Almond Dblpdfxddba}
+An Axiomatization of Loglinear Models with an Application to the Model-Search Problem | Francesco M. Malvestuto {Francesco M. Malvestuto Dblpccxeijh}
+MENTOR: A Bayesian Model for Prediction and Intervention in Mental Retardation | Subramani Mani {Subramani Mani Dblpbcxdbcf}
+Evaluating and Comparing Classifiers: Complexity Measures | J. Kent Martin {J. Kent Martin Dblphjxfeaf}
+An Exact Probability Metric for Decision Tree Splitting | J. Kent Martin {J. Kent Martin Dblphjxfeaf}
+Dynamical Learning Bias Selection | Christopher J. Merz {Christopher J. Merz Dblpaaxedii}
+Modeling Life Time Data by Neural Networks | Young B. Moon {Young B. Moon Dblpjjxbdfj}; Hyune-Ju Kim {Hyune-Ju Kim Dblpcjxeadb}
+Statistical Preprocessing for Decision Tree Induction | Sreerama K. Murthy {Sreerama K. Murthy Dblpbdxccgb}
+Part-of-Speech Tagging from "Small" Data Sets | Eric Neufeld {Eric Neufeld Dblpagxegcj}; Greg Adams {Greg Adams Dblpdfxeiih}
+Detecting Complex Dependencies in Categorical Data | Tim Oates {Tim Oates Dblpdexdice}; Matthew D. Schmill {Matthew D. Schmill Dblpbexhff}; Dawn E. Gregory {Dawn E. Gregory Dblpcdxdiea}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+Searching for Dependencies in Bayesian Classifiers | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+A Causal Calculus for Statistical Research | Judea Pearl {Judea Pearl Dblppxjudeapearl}
+Learning Bayesian Networks Using Feature Selection | Gregory M. Provan {Gregory M. Provan Dblpibxcije}; Moninder Singh {Moninder Singh Dblpbbxbcig}
+Framework for a Generic Knowledge Discovery Toolkit | Patricia J. Riddle {Patricia J. Riddle Dblpbixcjbf}; Roman Fresnedo {Roman Fresnedo Dblpbgcxfabb}; David Newman {David Newman Dblpeaxfjii}
+Combining Statistics and AI in the Optimization of Semiconductors for Solar Cells | Jörg Risius; Günter Seidelmann {Günter Seidelmann Dblphbxbghd}
+A Generalization of the Tetrad Representation Theorem | Glenn Shafer {Glenn Shafer Dblpfgxchda}; Alexander Kogan {Alexander Kogan Dblpdixefai}; Peter Spirtes {Peter Spirtes Dblpihxdffa}
+Representing and Solving Asymmetric Decision Problems Using Valuation Networks | Prakash P. Shenoy {Prakash P. Shenoy Dblpjjxfedi}
+Data Representations in Learning | Geetha Srikantan {Geetha Srikantan Dblpijxgjce}; Sargur N. Srihari {Sargur N. Srihari Dblpsxsargurnsrihari}
+Control Representation in an EDA Assistant | Robert St. Amant {Robert St. Amant Dblpihxcdgg}; Paul R. Cohen {Paul R. Cohen Dblpfjxiea}
+A Hill-Climbing Approach to Construct Near-Optimal Decision Trees | Xiaorong Sun {Xiaorong Sun Dblpbexbijj}; Steve Y. Chiu {Steve Y. Chiu Dblpbcxgjge}; Louis Anthony Cox Jr {Louis Anthony Cox Jr. Dblpffxefgd}
+Likelihood-based Causal Inference | Qing Yao {Qing Yao Dblpgcxfdfi}; David Tritchler {David Tritchler Dblpejxdiee}
+Learning from Data by Guiding the Analyst: On the Representation, Use and Creation of Visual Statistical Strategies | Forrest W. Young {Forrest W. Young Dblpfaxdchj}; David J. Lubinsky {David J. Lubinsky Dblpfexghaj}
+Index | Doug Fisher {Doug Fisher Dblpfdxgecb}; Hans-Joachim Lenz {Hans-Joachim Lenz Dblplxhjlenz}
+@session Tutorials |
+@talk Machine Learning | David Aha {David W. Aha Dblpcfxffh}
+@talk Statistical Methods for Inducing Models from Data | Steffen Lauritzen {Steffen Lauritzen Dblpjhxcaeg}
+@talk Probabilistic Models of Causality | Glenn Shafer {Glenn Shafer Dblpfgxchda}
+@talk Statistical Models for Function Estimation and Classification | Trevor Hastie {Trevor Hastie Dblphxtrevorhastie}
